@@ -1,6 +1,7 @@
 "use server"
 
 import { sql } from "@/lib/db"
+import { isAdminAuthed } from "@/app/actions/admin-auth"
 
 export interface Subscriber {
   id: string
@@ -42,6 +43,9 @@ export async function subscribeToNewsletter(email: string) {
 
 export async function getAllSubscribers(): Promise<Subscriber[]> {
   try {
+    if (!(await isAdminAuthed())) {
+      return []
+    }
     const subscribers = await sql`
       SELECT id, email, subscribed_at FROM newsletter_subscribers 
       ORDER BY subscribed_at DESC
