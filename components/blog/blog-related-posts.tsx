@@ -17,22 +17,22 @@ export function BlogRelatedPosts({ currentSlug, currentCategory }: BlogRelatedPo
   if (relatedPosts.length === 0) return null
 
   return (
-    <section className="py-16 bg-muted/30">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">Continue Reading</h2>
+    <section className="py-20 bg-mist">
+      <div className="container mx-auto px-6 sm:px-8 lg:px-12">
+        <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy mb-12 text-center tracking-tight">Continue Reading</h2>
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {relatedPosts.map((post) => (
             <Link key={post.slug} href={`/blog/${post.slug}`} className="group">
-              <Card className="h-full hover:shadow-xl transition-all duration-300 border-2 hover:border-primary/20">
-                <CardContent className="p-6">
-                  <Badge variant="secondary" className="bg-primary/10 text-primary hover:bg-primary/20 mb-4">
+              <Card className="h-full rounded-3xl border border-hairline bg-white shadow-[0_1px_3px_rgba(16,40,68,0.05)] hover:shadow-[0_10px_36px_rgba(16,40,68,0.08)] hover:border-gold-dark/40 transition-all duration-300">
+                <CardContent className="p-7">
+                  <Badge variant="secondary" className="bg-cream-tint text-orange-dark hover:bg-cream-tint border border-hairline mb-4">
                     {post.category}
                   </Badge>
-                  <h3 className="text-xl font-bold mb-3 group-hover:text-primary transition-colors text-balance">
+                  <h3 className="font-serif text-xl font-bold text-navy mb-3 group-hover:text-orange-dark transition-colors text-balance leading-snug">
                     {post.title}
                   </h3>
-                  <p className="text-muted-foreground mb-4 text-sm line-clamp-3">{post.excerpt}</p>
-                  <div className="flex items-center gap-2 text-primary font-medium text-sm">
+                  <p className="text-body-muted mb-5 text-sm line-clamp-3 leading-relaxed">{post.excerpt}</p>
+                  <div className="flex items-center gap-2 text-orange-dark font-medium text-sm">
                     Read more
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </div>

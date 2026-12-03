@@ -35,11 +35,13 @@ export function ProgramFaq() {
   const [openIndex, setOpenIndex] = useState<number | null>(0)
 
   return (
-    <section className="py-20 sm:py-28 bg-muted/40">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
+    <section className="py-24 sm:py-32 bg-white">
+      <div className="container mx-auto px-6 sm:px-8 lg:px-12 max-w-4xl">
         <div className="text-center mb-12">
-          <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-primary mb-4">Before You Book</p>
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black text-accent text-balance">
+          <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-orange-dark mb-5">
+            Before You Book
+          </p>
+          <h2 className="font-serif text-4xl sm:text-5xl font-bold text-navy tracking-tight leading-[1.1] text-balance">
             Quick Answers Before You Book
           </h2>
         </div>
@@ -48,22 +50,24 @@ export function ProgramFaq() {
           {FAQS.map((faq, index) => (
             <div
               key={index}
-              className="border border-border rounded-2xl overflow-hidden bg-white transition-all duration-200 hover:shadow-md"
+              className="border border-hairline rounded-2xl overflow-hidden bg-white shadow-[0_1px_3px_rgba(16,40,68,0.05)]"
             >
               <button
                 onClick={() => setOpenIndex(openIndex === index ? null : index)}
-                className="w-full px-6 py-5 flex items-center justify-between text-left hover:bg-muted/40 transition-colors"
+                className="w-full px-6 py-5 flex items-center justify-between text-left transition-colors"
                 aria-expanded={openIndex === index}
               >
-                <span className="font-bold text-foreground pr-4">{faq.question}</span>
+                <span className="font-semibold text-navy pr-4">{faq.question}</span>
                 <ChevronDown
-                  className={`w-5 h-5 text-primary flex-shrink-0 transition-transform duration-200 ${
+                  className={`w-5 h-5 text-orange-dark flex-shrink-0 transition-transform duration-200 ${
                     openIndex === index ? "rotate-180" : ""
                   }`}
                 />
               </button>
-              <div className={`overflow-hidden transition-all duration-200 ${openIndex === index ? "max-h-[500px]" : "max-h-0"}`}>
-                <div className="px-6 pb-5 pt-1 text-foreground/70 leading-relaxed">{faq.answer}</div>
+              <div
+                className={`overflow-hidden transition-all duration-200 ${openIndex === index ? "max-h-[500px]" : "max-h-0"}`}
+              >
+                <div className="px-6 pb-5 pt-1 text-body-muted leading-relaxed">{faq.answer}</div>
               </div>
             </div>
           ))}

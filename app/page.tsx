@@ -1,8 +1,6 @@
 import { Header } from "@/components/header"
 import { Hero } from "@/components/hero"
 import { PatternSection } from "@/components/pattern-section"
-import { ProblemsSection } from "@/components/problems-section"
-import { SolutionSection } from "@/components/solution-section"
 import { MethodSection } from "@/components/method-section"
 import { OfferSection } from "@/components/offer-section"
 import { ForYouSection } from "@/components/for-you-section"
@@ -19,8 +17,6 @@ export default function Home() {
       <main>
         <Hero />
         <PatternSection />
-        <ProblemsSection />
-        <SolutionSection />
         <MethodSection />
         <OfferSection />
         <ForYouSection />

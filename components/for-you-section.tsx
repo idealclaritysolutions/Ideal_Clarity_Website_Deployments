@@ -18,42 +18,36 @@ export function ForYouSection() {
   ]
 
   return (
-    <section className="py-20 sm:py-28 bg-background">
+    <section className="py-24 sm:py-32 bg-cream">
       <div className="container mx-auto px-6 sm:px-8 lg:px-12">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
-            <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-primary mb-4">Is This The Right Conversation For You?</p>
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black text-accent text-balance">
+            <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-orange-dark mb-4">Is This The Right Conversation For You?</p>
+            <h2 className="font-serif font-bold text-navy tracking-tight text-4xl sm:text-5xl leading-[1.1]">
               Let&apos;s Be Honest About Fit
             </h2>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
-            {/* This Is For You */}
-            <div className="p-8 sm:p-10 rounded-3xl bg-secondary/5 border-2 border-secondary/20 shadow-sm">
-              <h3 className="font-serif text-2xl sm:text-3xl font-bold mb-6 text-accent">This Is For You If:</h3>
+          <div className="grid md:grid-cols-2 gap-8 lg:gap-12 items-start">
+            <div className="py-2">
+              <h3 className="font-serif text-2xl sm:text-3xl font-bold mb-6 text-navy">This Is For You If:</h3>
               <ul className="space-y-4">
                 {forYou.map((item, index) => (
                   <li key={index} className="flex items-start gap-3">
-                    <div className="p-1 rounded-full bg-secondary/20 shrink-0 mt-0.5">
-                      <Check className="w-4 h-4 text-secondary" />
-                    </div>
-                    <p className="text-foreground/80 leading-relaxed">{item}</p>
+                    <Check className="w-5 h-5 text-gold-dark shrink-0 mt-0.5" />
+                    <p className="text-body leading-relaxed">{item}</p>
                   </li>
                 ))}
               </ul>
             </div>
 
-            {/* This Is NOT For You */}
-            <div className="p-8 sm:p-10 rounded-3xl bg-muted/50 border-2 border-border shadow-sm">
-              <h3 className="font-serif text-2xl sm:text-3xl font-bold mb-6 text-accent">This Is NOT For You If:</h3>
+            <div className="p-8 sm:p-10 rounded-3xl bg-white border border-hairline shadow-[0_1px_3px_rgba(16,40,68,0.05)]">
+              <h3 className="font-serif text-2xl sm:text-3xl font-bold mb-6 text-navy">This Is NOT For You If:</h3>
               <ul className="space-y-4">
                 {notForYou.map((item, index) => (
                   <li key={index} className="flex items-start gap-3">
-                    <div className="p-1 rounded-full bg-destructive/10 shrink-0 mt-0.5">
-                      <X className="w-4 h-4 text-destructive" />
-                    </div>
-                    <p className="text-foreground/70 leading-relaxed">{item}</p>
+                    <X className="w-5 h-5 text-body-muted/60 shrink-0 mt-0.5" />
+                    <p className="text-body-muted leading-relaxed">{item}</p>
                   </li>
                 ))}
               </ul>

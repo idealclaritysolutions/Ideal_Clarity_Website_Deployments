@@ -15,8 +15,8 @@ export function BlogPostContent({ content }: BlogPostContentProps) {
         prose-p:leading-relaxed prose-p:mb-4
         [&_p:empty]:h-6 [&_p:empty]:mb-4
         prose-li:my-2 
-        prose-strong:text-primary prose-strong:font-semibold 
-        prose-a:text-primary prose-a:underline hover:prose-a:text-primary/80"
+        prose-strong:text-navy prose-strong:font-semibold
+        prose-a:text-orange-dark prose-a:underline hover:prose-a:text-primary"
       dangerouslySetInnerHTML={{ __html: content }}
     />
   )

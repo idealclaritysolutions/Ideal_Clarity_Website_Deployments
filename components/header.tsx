@@ -34,7 +34,7 @@ export function Header() {
     <>
       {/* Full-page backdrop — rendered at body level */}
       <div
-        className="fixed inset-0 bg-accent/60 backdrop-blur-sm z-[9998]"
+        className="fixed inset-0 bg-navy/50 backdrop-blur-sm z-[9998]"
         onClick={() => setOpen(false)}
         aria-hidden="true"
       />
@@ -42,7 +42,7 @@ export function Header() {
       {/* Drawer — solid white, full height, rendered at body level */}
       <div className="fixed top-0 right-0 bottom-0 w-[320px] sm:w-[380px] bg-white z-[9999] flex flex-col shadow-2xl animate-in slide-in-from-right duration-300">
         <div className="flex items-center justify-between px-6 py-5 border-b border-border">
-          <span className="font-serif font-bold text-xl text-accent">Menu</span>
+          <span className="font-serif font-bold text-xl text-navy">Menu</span>
           <Button
             variant="ghost"
             size="icon"
@@ -86,8 +86,8 @@ export function Header() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur border-b border-border shadow-[0_1px_12px_rgba(30,58,95,0.05)]">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+      <header className="sticky top-0 z-50 w-full bg-white backdrop-blur border-b border-hairline shadow-[0_1px_0_rgba(16,40,68,0.04)]">
+        <div className="container mx-auto px-6 sm:px-8 lg:px-12">
           <div className="flex h-20 items-center justify-between gap-4">
             <Link href="/" className="flex items-center shrink-0">
               <Image
@@ -110,7 +110,7 @@ export function Header() {
                   {label}
                 </Link>
               ))}
-              <Button asChild className="rounded-full font-bold shadow-md hover:shadow-lg transition-all h-auto py-3 px-6 text-sm whitespace-normal text-center leading-snug max-w-[290px]">
+              <Button asChild className="rounded-full bg-primary hover:bg-orange-dark text-white font-semibold shadow-none transition-all h-auto py-3 px-6 text-sm whitespace-normal text-center leading-snug max-w-[290px]">
                 <Link href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
                   {CTA_LABEL}
                   <ArrowRight className="h-4 w-4 shrink-0" />

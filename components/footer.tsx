@@ -8,11 +8,11 @@ const LINKEDIN_URL =
 export function Footer() {
   return (
     <footer className="bg-accent text-white">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div className="container mx-auto px-6 sm:px-8 lg:px-12 py-16 sm:py-20">
         <div className="flex flex-col items-center text-center">
           <Link href="/" className="inline-block mb-5">
-            <span className="font-serif text-3xl font-black tracking-tight text-white">
-              Ideal <span className="text-primary">Clarity</span>
+            <span className="font-serif text-3xl font-bold tracking-tight text-white">
+              Ideal <span className="text-gold">Clarity</span>
             </span>
           </Link>
 
@@ -28,7 +28,7 @@ export function Footer() {
             href={CALENDLY_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-primary hover:bg-primary/90 text-white font-bold px-8 py-4 shadow-lg hover:shadow-xl transition-all mb-12"
+            className="inline-flex items-center gap-2 rounded-full bg-primary hover:bg-orange-dark text-white font-semibold px-8 py-4 transition-all mb-12"
           >
             {CTA_LABEL}
             <ArrowRight className="w-5 h-5" />

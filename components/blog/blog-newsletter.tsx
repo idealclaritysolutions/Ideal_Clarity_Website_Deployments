@@ -33,14 +33,12 @@ export function BlogNewsletter() {
   }
 
   return (
-    <section className="py-16 md:py-24 bg-accent/5">
+    <section className="py-20 md:py-28 bg-mist">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto text-center">
-          <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-6">
-            <Mail className="w-8 h-8 text-primary" />
-          </div>
-          <h2 className="font-serif text-3xl md:text-4xl font-black mb-4 text-balance text-accent">Get New Articles In Your Inbox</h2>
-          <p className="text-lg text-muted-foreground mb-8 text-balance">
+          <Mail className="w-8 h-8 text-gold-dark mx-auto mb-6" />
+          <h2 className="font-serif text-3xl md:text-4xl font-bold mb-5 text-balance text-navy tracking-tight">Get New Articles In Your Inbox</h2>
+          <p className="text-lg text-body-muted mb-9 text-balance leading-relaxed">
             Practical strategies on breaking through what&apos;s blocking you — delivered when new articles are
             published. No spam. No fluff. Just clarity.
           </p>
@@ -58,7 +56,7 @@ export function BlogNewsletter() {
             <Button
               type="submit"
               size="lg"
-              className="h-12 px-8"
+              className="h-12 px-8 rounded-full bg-primary hover:bg-orange-dark font-semibold"
               disabled={status === "loading" || status === "success"}
             >
               {status === "loading" ? "Subscribing..." : status === "success" ? "Subscribed!" : "Subscribe"}
@@ -66,13 +64,13 @@ export function BlogNewsletter() {
           </form>
 
           {status === "success" && (
-            <p className="text-sm text-primary mt-4 font-medium">Thanks for subscribing! Check your email.</p>
+            <p className="text-sm text-orange-dark mt-4 font-medium">Thanks for subscribing! Check your email.</p>
           )}
           {status === "error" && (
             <p className="text-sm text-destructive mt-4">Something went wrong. Please try again.</p>
           )}
 
-          <p className="text-sm text-muted-foreground mt-4">No spam. Unsubscribe anytime.</p>
+          <p className="text-sm text-body-muted mt-4">No spam. Unsubscribe anytime.</p>
         </div>
       </div>
     </section>

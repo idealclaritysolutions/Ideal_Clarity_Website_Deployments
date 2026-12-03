@@ -45,48 +45,44 @@ const TEXT_SHOTS = [
 
 export function Testimonial() {
   return (
-    <section className="py-20 sm:py-28 bg-muted/40 relative overflow-hidden">
+    <section className="py-24 sm:py-32 bg-white">
       <div className="container mx-auto px-6 sm:px-8 lg:px-12">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-primary mb-4">
+            <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-orange-dark mb-4">
               What Changed After Working With Chi-Chi
             </p>
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black text-accent text-balance">
+            <h2 className="font-serif font-bold text-navy tracking-tight text-4xl sm:text-5xl leading-[1.1]">
               Clarity Is Powerful When It Finally Leads To Action
             </h2>
           </div>
 
           <div className="grid sm:grid-cols-2 gap-6 sm:gap-8 mb-20">
             {testimonials.map((t) => (
-              <Card key={t.name} className="relative p-8 bg-white shadow-lg border border-border rounded-3xl overflow-hidden flex flex-col">
-                {/* Accent bar */}
-                <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-primary via-primary/80 to-secondary/70" />
-
+              <Card key={t.name} className="relative p-8 bg-white border border-hairline rounded-3xl shadow-[0_1px_3px_rgba(16,40,68,0.05)] flex flex-col">
+                <span className="font-serif text-5xl text-gold-dark leading-none mb-4" aria-hidden="true">&ldquo;</span>
                 <blockquote className="mb-6 flex-1">
-                  <p className="text-base sm:text-lg text-foreground/90 leading-relaxed text-pretty">
-                    &quot;{t.quote}&quot;
+                  <p className="text-base sm:text-lg text-body leading-relaxed">
+                    {t.quote}
                   </p>
                 </blockquote>
 
-                {/* Client info */}
-                <div className="flex items-center gap-3 pt-4 border-t border-border">
-                  <div className="flex-shrink-0 w-11 h-11 rounded-full bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-white font-bold text-sm">
+                <div className="flex items-center gap-3 pt-4 border-t border-hairline">
+                  <div className="flex-shrink-0 w-11 h-11 rounded-full bg-cream-tint text-navy font-serif border border-gold/50 flex items-center justify-center font-bold text-sm">
                     {t.initials}
                   </div>
                   <div>
-                    <p className="font-bold text-foreground">{t.name}</p>
-                    <p className="text-sm text-muted-foreground">{t.role}</p>
+                    <p className="font-bold text-navy">{t.name}</p>
+                    <p className="text-sm text-body-muted">{t.role}</p>
                   </div>
                 </div>
               </Card>
             ))}
           </div>
 
-          {/* Client text wall — same proof strip as the Next Chapter page */}
           <div className="text-center mb-8">
-            <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-primary mb-3">The Texts Keep Coming In</p>
-            <h3 className="font-serif text-2xl sm:text-3xl font-bold text-accent">Real clients. Real texts. Real launches.</h3>
+            <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-orange-dark mb-3">The Texts Keep Coming In</p>
+            <h3 className="font-serif text-2xl sm:text-3xl font-bold text-navy">Real clients. Real texts. Real launches.</h3>
           </div>
         </div>
       </div>
@@ -96,7 +92,7 @@ export function Testimonial() {
           {TEXT_SHOTS.map((shot) => (
             <figure
               key={shot.src}
-              className="relative w-[240px] sm:w-[270px] shrink-0 rounded-2xl overflow-hidden border border-border shadow-md bg-white snap-start"
+              className="relative w-[240px] sm:w-[270px] shrink-0 rounded-2xl overflow-hidden border border-hairline shadow-none bg-white snap-start"
             >
               <Image src={shot.src} alt={shot.alt} width={540} height={960} className="w-full h-auto" />
             </figure>

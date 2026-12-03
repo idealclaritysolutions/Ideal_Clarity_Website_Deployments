@@ -335,7 +335,6 @@ export default function AdminPage() {
             <Button onClick={handleLogin} className="w-full">
               Login
             </Button>
-            <p className="text-sm text-muted-foreground text-center">Default password: idealclarity2025</p>
           </CardContent>
         </Card>
       </div>

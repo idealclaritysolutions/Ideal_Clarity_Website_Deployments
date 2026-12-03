@@ -43,13 +43,13 @@ export function ContactForm() {
   }
 
   return (
-    <div className="bg-white border-2 border-border rounded-2xl p-8 shadow-lg">
-      <h2 className="font-serif text-2xl font-bold text-accent mb-2">Or Send a Message</h2>
-      <p className="text-muted-foreground mb-6">Have a quick question? Send me a message and I&apos;ll get back to you.</p>
+    <div className="bg-white border border-hairline rounded-3xl p-8 shadow-[0_1px_3px_rgba(16,40,68,0.05)]">
+      <h2 className="font-serif text-2xl font-bold text-navy mb-2">Or Send a Message</h2>
+      <p className="text-body-muted mb-6">Have a quick question? Send me a message and I&apos;ll get back to you.</p>
 
       <form onSubmit={handleSubmit} className="space-y-5">
         <div className="space-y-2">
-          <Label htmlFor="name" className="text-accent font-medium">
+          <Label htmlFor="name" className="text-navy font-medium">
             Your Name *
           </Label>
           <Input
@@ -64,7 +64,7 @@ export function ContactForm() {
         </div>
 
         <div className="space-y-2">
-          <Label htmlFor="email" className="text-accent font-medium">
+          <Label htmlFor="email" className="text-navy font-medium">
             Your Email *
           </Label>
           <Input
@@ -79,7 +79,7 @@ export function ContactForm() {
         </div>
 
         <div className="space-y-2">
-          <Label htmlFor="subject" className="text-accent font-medium">
+          <Label htmlFor="subject" className="text-navy font-medium">
             Subject
           </Label>
           <Input
@@ -93,7 +93,7 @@ export function ContactForm() {
         </div>
 
         <div className="space-y-2">
-          <Label htmlFor="message" className="text-accent font-medium">
+          <Label htmlFor="message" className="text-navy font-medium">
             Your Message *
           </Label>
           <Textarea
@@ -111,7 +111,7 @@ export function ContactForm() {
           type="submit"
           size="lg"
           disabled={isSubmitting}
-          className="w-full bg-accent hover:bg-accent/90 text-white"
+          className="w-full rounded-full bg-primary hover:bg-orange-dark text-white font-semibold"
         >
           {isSubmitting ? (
             "Sending..."
@@ -130,10 +130,10 @@ export function ContactForm() {
         )}
       </form>
 
-      <div className="mt-6 pt-6 border-t border-border">
-        <p className="text-sm text-muted-foreground text-center">
+      <div className="mt-6 pt-6 border-t border-hairline">
+        <p className="text-sm text-body-muted text-center">
           Ready to take action?{" "}
-          <Link href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 font-medium">
+          <Link href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="text-orange-dark hover:text-primary font-medium">
             {CTA_LABEL}
           </Link>
         </p>

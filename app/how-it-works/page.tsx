@@ -12,7 +12,7 @@ import { MethodCTA } from "@/components/breakthrough/breakthrough-cta"
 export const metadata: Metadata = {
   title: "How It Works — The Ideal Clarity Method™ | Ideal Clarity Solutions LLC",
   description:
-    "The Ideal Clarity Method™: six steps — Define, Diagnose, Decode, Rebuild, Design, Do — that remove the block keeping you from the thing you keep postponing, with weekly 1:1 sessions, a daily breathwork and evidence practice, and Voxer support between sessions.",
+    "The Ideal Clarity Method™: six steps — Define, Diagnose, Decode, Rebuild, Design, Do — that remove the block keeping you from the thing you keep postponing, with weekly 1:1 sessions, a daily breathwork and evidence practice, and text or call support between sessions.",
 }
 
 export default function HowItWorksPage() {

@@ -14,25 +14,23 @@ export function ContactInfo() {
   return (
     <div className="space-y-8">
       <div>
-        <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-primary mb-3">The Next Chapter Conversation</p>
-        <h2 className="font-serif text-3xl font-black text-accent mb-4">What Happens On The Call</h2>
-        <p className="text-foreground/70 leading-relaxed">45 minutes. Focused, honest, and about one thing: the idea you keep postponing.</p>
+        <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-orange-dark mb-4">The Next Chapter Conversation</p>
+        <h2 className="font-serif text-3xl sm:text-4xl font-bold text-navy mb-4 tracking-tight">What Happens On The Call</h2>
+        <p className="text-body-muted leading-relaxed">45 minutes. Focused, honest, and about one thing: the idea you keep postponing.</p>
       </div>
 
       {/* What Happens on Call */}
       <div className="space-y-4">
         {callSteps.map((step, index) => (
-          <Card key={index} className="p-5 bg-muted/30 border border-border">
+          <Card key={index} className="p-6 bg-mist border border-hairline rounded-3xl shadow-none">
             <div className="flex items-start gap-4">
-              <div className="p-2 rounded-lg bg-primary/10 shrink-0">
-                <step.icon className="w-5 h-5 text-primary" />
-              </div>
+              <step.icon className="w-5 h-5 text-gold-dark shrink-0 mt-1" />
               <div>
-                <p className="font-semibold text-accent mb-2">{step.title}</p>
-                <ul className="space-y-1">
+                <p className="font-semibold text-navy mb-2">{step.title}</p>
+                <ul className="space-y-1.5">
                   {step.items.map((item, idx) => (
-                    <li key={idx} className="flex items-start gap-2 text-sm text-foreground/70">
-                      <span className="text-primary mt-1">•</span>
+                    <li key={idx} className="flex items-start gap-2 text-sm text-body-muted leading-relaxed">
+                      <span className="text-gold-dark mt-0.5">•</span>
                       <span>{item}</span>
                     </li>
                   ))}
@@ -44,19 +42,19 @@ export function ContactInfo() {
       </div>
 
       {/* No Pitch Promise */}
-      <Card className="p-6 bg-secondary/5 border-2 border-secondary/20">
-        <p className="text-lg font-semibold text-accent mb-2">No pitch. No pressure. Just clarity.</p>
-        <p className="text-foreground/70 text-sm">
+      <Card className="p-7 bg-cream border border-hairline rounded-3xl shadow-none">
+        <p className="font-serif text-lg font-bold text-navy mb-2">No pitch. No pressure. Just clarity.</p>
+        <p className="text-body-muted text-sm leading-relaxed">
           If it&apos;s a fit and you&apos;re ready, you can enroll on the call.
           If it&apos;s not a fit, I&apos;ll tell you honestly and point you in the right direction.
         </p>
       </Card>
 
       {/* CTA - Book Your Conversation */}
-      <div className="bg-gradient-to-br from-primary/10 to-primary/5 p-6 rounded-2xl border-2 border-primary/20">
-        <h3 className="font-serif text-xl font-bold text-accent mb-2">Book Your Call</h3>
-        <p className="text-sm text-foreground/70 mb-4">Complimentary · 45 minutes · No pitch, no pressure</p>
-        <Button asChild size="lg" className="w-full bg-primary hover:bg-primary/90 text-white rounded-full font-bold h-auto py-4 whitespace-normal text-center leading-snug">
+      <div className="bg-cream-tint p-7 rounded-3xl border border-hairline">
+        <h3 className="font-serif text-xl font-bold text-navy mb-2">Book Your Call</h3>
+        <p className="text-sm text-body-muted mb-5">Complimentary · 45 minutes · No pitch, no pressure</p>
+        <Button asChild size="lg" className="w-full rounded-full bg-primary hover:bg-orange-dark text-white font-semibold h-auto py-4 whitespace-normal text-center leading-snug">
           <Link href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
             {CTA_LABEL}
           </Link>
@@ -65,16 +63,16 @@ export function ContactInfo() {
 
       {/* Other Ways to Reach Me */}
       <div className="space-y-4">
-        <h3 className="font-serif text-xl font-bold text-accent mb-4">Other Ways To Reach Me</h3>
+        <h3 className="font-serif text-xl font-bold text-navy mb-4">Other Ways To Reach Me</h3>
 
         <Link
           href="mailto:idealclaritysolutions@gmail.com"
-          className="flex items-start gap-4 p-4 rounded-lg border border-border hover:border-primary/50 hover:bg-accent/5 transition-all group"
+          className="flex items-start gap-4 p-5 rounded-2xl border border-hairline hover:border-gold-dark/50 hover:bg-cream transition-all group"
         >
-          <Mail className="w-5 h-5 text-primary mt-0.5 group-hover:scale-110 transition-transform" />
+          <Mail className="w-5 h-5 text-orange-dark mt-0.5" />
           <div>
-            <div className="font-semibold text-accent mb-1">Email</div>
-            <div className="text-sm text-muted-foreground">idealclaritysolutions@gmail.com</div>
+            <div className="font-semibold text-navy mb-1">Email</div>
+            <div className="text-sm text-body-muted">idealclaritysolutions@gmail.com</div>
           </div>
         </Link>
 
@@ -82,12 +80,12 @@ export function ContactInfo() {
           href="https://instagram.com/idealclarity"
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-start gap-4 p-4 rounded-lg border border-border hover:border-primary/50 hover:bg-accent/5 transition-all group"
+          className="flex items-start gap-4 p-5 rounded-2xl border border-hairline hover:border-gold-dark/50 hover:bg-cream transition-all group"
         >
-          <Instagram className="w-5 h-5 text-primary mt-0.5 group-hover:scale-110 transition-transform" />
+          <Instagram className="w-5 h-5 text-orange-dark mt-0.5" />
           <div>
-            <div className="font-semibold text-accent mb-1">Instagram</div>
-            <div className="text-sm text-muted-foreground">@idealclarity</div>
+            <div className="font-semibold text-navy mb-1">Instagram</div>
+            <div className="text-sm text-body-muted">@idealclarity</div>
           </div>
         </Link>
 
@@ -95,12 +93,12 @@ export function ContactInfo() {
           href="https://www.linkedin.com/in/chidinma-cynthia-jones-csm-psm-bb78aa15a"
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-start gap-4 p-4 rounded-lg border border-border hover:border-primary/50 hover:bg-accent/5 transition-all group"
+          className="flex items-start gap-4 p-5 rounded-2xl border border-hairline hover:border-gold-dark/50 hover:bg-cream transition-all group"
         >
-          <Linkedin className="w-5 h-5 text-primary mt-0.5 group-hover:scale-110 transition-transform" />
+          <Linkedin className="w-5 h-5 text-orange-dark mt-0.5" />
           <div>
-            <div className="font-semibold text-accent mb-1">LinkedIn</div>
-            <div className="text-sm text-muted-foreground">Connect professionally</div>
+            <div className="font-semibold text-navy mb-1">LinkedIn</div>
+            <div className="text-sm text-body-muted">Connect professionally</div>
           </div>
         </Link>
 
@@ -108,12 +106,12 @@ export function ContactInfo() {
           href="https://wa.me/14796575461"
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-start gap-4 p-4 rounded-lg border border-border hover:border-primary/50 hover:bg-accent/5 transition-all group"
+          className="flex items-start gap-4 p-5 rounded-2xl border border-hairline hover:border-gold-dark/50 hover:bg-cream transition-all group"
         >
-          <MessageCircle className="w-5 h-5 text-primary mt-0.5 group-hover:scale-110 transition-transform" />
+          <MessageCircle className="w-5 h-5 text-orange-dark mt-0.5" />
           <div>
-            <div className="font-semibold text-accent mb-1">WhatsApp</div>
-            <div className="text-sm text-muted-foreground">Chat with me directly</div>
+            <div className="font-semibold text-navy mb-1">WhatsApp</div>
+            <div className="text-sm text-body-muted">Chat with me directly</div>
           </div>
         </Link>
       </div>

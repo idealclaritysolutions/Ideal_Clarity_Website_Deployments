@@ -93,7 +93,7 @@ export default function PrivacyPolicyPage() {
               <li>Calendly (scheduling)</li>
               <li>Zoom (video sessions)</li>
               <li>Stripe or PayPal (payment processing)</li>
-              <li>Voxer (async communication)</li>
+              <li>Text messaging and phone providers (between-session communication)</li>
               <li>Email service providers</li>
               <li>Website hosting and analytics providers</li>
             </ul>

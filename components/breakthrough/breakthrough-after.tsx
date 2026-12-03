@@ -36,38 +36,36 @@ export function MethodScenarios() {
   ]
 
   return (
-    <section className="py-20 sm:py-28 bg-muted/40">
+    <section className="py-24 sm:py-32 bg-cream">
       <div className="container mx-auto px-6 sm:px-8 lg:px-12">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
-            <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-primary mb-4">The Method In Action</p>
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black text-accent text-balance">
+            <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-orange-dark mb-4">The Method In Action</p>
+            <h2 className="font-serif font-bold text-navy tracking-tight text-4xl sm:text-5xl leading-[1.1] text-balance">
               What This Looks Like In Real Life
             </h2>
           </div>
 
           <div className="space-y-8">
             {scenarios.map((scenario, index) => (
-              <Card key={index} className="p-8 sm:p-10 bg-white border border-border shadow-lg rounded-3xl">
+              <Card key={index} className="p-8 sm:p-10 bg-white border border-hairline shadow-[0_1px_3px_rgba(16,40,68,0.05)] rounded-3xl">
                 <div className="flex items-start gap-4 mb-6">
-                  <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
-                    <scenario.icon className="w-6 h-6 text-primary" />
-                  </div>
+                  <scenario.icon className="w-7 h-7 text-gold-dark shrink-0 mt-1" />
                   <div>
-                    <span className="text-sm font-bold text-primary uppercase tracking-wide">{scenario.label}</span>
-                    <h3 className="font-serif text-2xl font-bold text-accent">{scenario.title}</h3>
+                    <span className="text-sm font-bold text-orange-dark uppercase tracking-wide">{scenario.label}</span>
+                    <h3 className="font-serif text-2xl font-bold text-navy">{scenario.title}</h3>
                   </div>
                 </div>
 
-                <p className="text-lg text-foreground/80 leading-relaxed mb-8">{scenario.situation}</p>
+                <p className="text-lg text-body-muted leading-relaxed mb-8">{scenario.situation}</p>
 
                 <div className="space-y-4">
                   {scenario.walkthrough.map((row, i) => (
                     <div key={i} className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4">
-                      <span className="font-bold text-accent sm:w-24 shrink-0">
-                        {i + 1}. {row.step}
+                      <span className="font-bold text-navy sm:w-28 shrink-0">
+                        <span className="font-serif text-gold-dark mr-1">{i + 1}.</span> {row.step}
                       </span>
-                      <p className="text-foreground/75 leading-relaxed">{row.text}</p>
+                      <p className="text-body-muted leading-relaxed">{row.text}</p>
                     </div>
                   ))}
                 </div>
@@ -75,9 +73,9 @@ export function MethodScenarios() {
             ))}
           </div>
 
-          <Card className="mt-10 p-8 bg-accent text-white text-center rounded-3xl border-0">
-            <p className="font-serif text-xl sm:text-2xl font-bold mb-2">Every outcome starts the same way: by moving.</p>
-            <p className="text-white/80 leading-relaxed">
+          <Card className="mt-10 p-8 bg-cream-tint border border-hairline shadow-[0_1px_3px_rgba(16,40,68,0.05)] text-center rounded-3xl">
+            <p className="font-serif text-xl sm:text-2xl font-bold text-navy mb-2">Every outcome starts the same way: by moving.</p>
+            <p className="text-body-muted leading-relaxed">
               Because the alternative — staying in planning mode — gets you zero data and zero momentum.
             </p>
           </Card>

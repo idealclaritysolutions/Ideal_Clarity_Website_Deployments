@@ -16,38 +16,38 @@ export function MethodProblem() {
   ]
 
   return (
-    <section className="py-20 sm:py-28 bg-background">
+    <section className="py-24 sm:py-32 bg-white">
       <div className="container mx-auto px-6 sm:px-8 lg:px-12">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-10">
-            <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-primary mb-4">The Problem</p>
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black text-accent text-balance">
+            <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-orange-dark mb-4">The Problem</p>
+            <h2 className="font-serif font-bold text-navy tracking-tight text-4xl sm:text-5xl leading-[1.1] text-balance">
               You Can&apos;t Think Your Way Past A Block
             </h2>
           </div>
 
-          <Card className="p-8 sm:p-10 bg-muted/40 border border-border shadow-lg rounded-3xl mb-12 text-center">
-            <p className="text-lg text-foreground/80 mb-6">You&apos;ve tried:</p>
+          <Card className="p-8 sm:p-10 bg-mist border border-hairline shadow-[0_1px_3px_rgba(16,40,68,0.05)] rounded-3xl mb-10 text-center">
+            <p className="text-lg text-body-muted mb-6">You&apos;ve tried:</p>
 
             <div className="grid sm:grid-cols-2 gap-4 mb-8 text-left">
               {tried.map((item, index) => (
-                <div key={index} className="flex items-center gap-3 p-4 bg-white rounded-xl border border-border">
-                  <div className="p-2 rounded-lg bg-destructive/10 shrink-0">
-                    <X className="w-4 h-4 text-destructive" />
+                <div key={index} className="flex items-center gap-3 p-4 bg-white rounded-xl border border-hairline">
+                  <div className="p-2 rounded-full bg-mist shrink-0">
+                    <X className="w-4 h-4 text-body-muted/60" />
                   </div>
-                  <span className="text-foreground/70">{item.text}</span>
+                  <span className="text-body-muted">{item.text}</span>
                 </div>
               ))}
             </div>
 
-            <p className="text-xl font-bold text-accent">None of it worked.</p>
+            <p className="text-xl font-bold text-navy">None of it worked.</p>
           </Card>
 
-          <div className="text-center space-y-6">
-            <p className="text-lg text-foreground/80 leading-relaxed">
+          <div className="text-center space-y-5">
+            <p className="text-lg text-body-muted leading-relaxed">
               Because the block isn&apos;t conscious. It&apos;s not something you can logic away.
             </p>
-            <p className="font-serif text-xl sm:text-2xl font-bold text-accent">
+            <p className="font-serif text-xl sm:text-2xl font-bold text-navy">
               It&apos;s a belief that feels like a fact.
             </p>
 
@@ -55,17 +55,17 @@ export function MethodProblem() {
               {beliefs.map((belief, index) => (
                 <span
                   key={index}
-                  className="px-4 py-2 bg-primary/10 text-primary font-medium rounded-full text-sm italic"
+                  className="px-4 py-2 bg-cream-tint text-navy border border-hairline font-medium rounded-full text-sm italic"
                 >
                   {belief}
                 </span>
               ))}
             </div>
 
-            <p className="text-lg text-foreground/80 leading-relaxed mt-8">
+            <p className="text-lg text-body-muted leading-relaxed mt-6">
               These feel true. So your brain protects you by keeping you in planning mode.
             </p>
-            <p className="text-xl font-bold text-primary">
+            <p className="text-xl font-semibold text-orange-dark">
               The way past it: name the thing, find the real block, expose the pattern, rewire the belief — then move.
             </p>
           </div>

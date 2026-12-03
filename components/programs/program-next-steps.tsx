@@ -1,4 +1,3 @@
-import { Card } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import { CALENDLY_URL, CTA_LABEL } from "@/lib/cta"
@@ -23,33 +22,36 @@ const OUTCOMES = [
 
 export function ProgramNextSteps() {
   return (
-    <section className="py-20 sm:py-28 bg-gradient-to-br from-accent via-accent/95 to-accent/90 text-white">
+    <section className="py-24 sm:py-32 bg-cream">
       <div className="container mx-auto px-6 sm:px-8 lg:px-12">
         <div className="max-w-3xl mx-auto text-center">
-          <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-primary mb-4">
+          <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-orange-dark mb-5">
             What Happens On The Call
           </p>
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black mb-6 text-balance">
+          <h2 className="font-serif text-4xl sm:text-5xl font-bold text-navy tracking-tight leading-[1.1] mb-6 text-balance">
             Your Next Step Is A Conversation
           </h2>
-          <p className="text-xl text-white/90 mb-12 leading-relaxed">
+          <p className="text-lg text-body-muted mb-12 leading-relaxed max-w-2xl mx-auto">
             Dream Accelerator™ starts with a complimentary 45-minute Next Chapter Conversation. Walk away ready to
             move:
           </p>
 
           <div className="grid sm:grid-cols-3 gap-5 mb-12 text-left">
             {OUTCOMES.map((item) => (
-              <Card key={item.n} className="p-6 bg-white/[0.06] border border-white/10 rounded-2xl">
-                <span className="font-serif text-3xl font-black text-primary block mb-3">{item.n}</span>
-                <h3 className="font-bold text-white mb-2 leading-snug">{item.title}</h3>
-                <p className="text-white/70 text-sm leading-relaxed">{item.text}</p>
-              </Card>
+              <div
+                key={item.n}
+                className="p-6 rounded-3xl border border-hairline bg-white shadow-[0_1px_3px_rgba(16,40,68,0.05)]"
+              >
+                <span className="font-serif text-3xl font-bold text-gold-dark block mb-3">{item.n}</span>
+                <h3 className="font-bold text-navy mb-2 leading-snug">{item.title}</h3>
+                <p className="text-body-muted text-sm leading-relaxed">{item.text}</p>
+              </div>
             ))}
           </div>
 
           <div className="space-y-3 mb-10">
-            <p className="text-lg text-white/90 font-semibold">No pitch. No pressure. Just clarity.</p>
-            <p className="text-white/70">
+            <p className="text-lg font-semibold text-navy">No pitch. No pressure. Just clarity.</p>
+            <p className="text-body-muted leading-relaxed">
               If it&apos;s a fit and you&apos;re ready, I&apos;ll tell you how we&apos;d work together. If it&apos;s not
               a fit, I&apos;ll tell you honestly and point you in the right direction.
             </p>
@@ -58,7 +60,7 @@ export function ProgramNextSteps() {
           <Button
             asChild
             size="lg"
-            className="text-base sm:text-lg px-8 sm:px-10 py-5 sm:py-6 h-auto rounded-full bg-primary hover:bg-primary/90 text-white shadow-xl hover:shadow-2xl transition-all font-bold whitespace-normal text-center leading-snug"
+            className="rounded-full bg-primary hover:bg-orange-dark text-white font-semibold px-9 py-4 h-auto text-base sm:text-lg whitespace-normal text-center leading-snug"
           >
             <Link href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
               {CTA_LABEL}
