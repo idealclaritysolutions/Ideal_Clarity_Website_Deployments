@@ -17,7 +17,7 @@ export function AboutBreakthrough() {
     },
     {
       icon: Lightbulb,
-      week: "Weeks 2-4",
+      week: "Then",
       title: "Executed",
       description: "Built my offer. Reached out to my network. Made offers.",
     },
@@ -27,7 +27,7 @@ export function AboutBreakthrough() {
     <section className="py-16 sm:py-24 bg-accent text-white">
       <div className="container mx-auto px-6 sm:px-8 lg:px-12">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-8 text-center">The Breakthrough</h2>
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black mb-8 text-center">The Breakthrough</h2>
           
           <Card className="p-8 sm:p-10 bg-white/5 border border-white/10 mb-12">
             <p className="text-xl sm:text-2xl font-bold text-primary mb-6 text-center">
@@ -39,7 +39,7 @@ export function AboutBreakthrough() {
             </p>
           </Card>
 
-          <h3 className="text-2xl font-bold mb-8 text-center">So I created The Breakthrough Protocol.</h3>
+          <h3 className="font-serif text-2xl font-bold mb-8 text-center">So I created The Ideal Clarity Method™.</h3>
 
           <div className="grid md:grid-cols-3 gap-6 mb-12">
             {steps.map((step, index) => (

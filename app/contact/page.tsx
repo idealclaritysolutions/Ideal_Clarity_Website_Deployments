@@ -8,7 +8,7 @@ import { ContactForm } from "@/components/contact/contact-form"
 export const metadata: Metadata = {
   title: "Contact - Ideal Clarity Solutions LLC",
   description:
-    "Book a free 30-minute strategy call. We'll identify what's blocking you and map out your next 4 weeks.",
+    "Book your FREE Next Chapter Conversation — a complimentary 45-minute conversation. We'll identify what's blocking you and find your clear next step.",
 }
 
 export default function ContactPage() {

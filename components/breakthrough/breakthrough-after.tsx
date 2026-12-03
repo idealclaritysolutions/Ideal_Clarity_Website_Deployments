@@ -1,66 +1,84 @@
 import { Card } from "@/components/ui/card"
-import { Trophy, BarChart3, RefreshCw } from "lucide-react"
+import { Sparkles, BookOpen } from "lucide-react"
 
-export function BreakthroughAfter() {
+export function MethodScenarios() {
   const scenarios = [
     {
-      icon: Trophy,
-      title: "Scenario 1: You get 1-3 yes's",
-      description: "Congratulations. You have clients. You're no longer stuck in planning mode.",
-      outcome: "You know what to do next: keep making offers, serve your clients, refine your process.",
-      highlight: true,
+      icon: Sparkles,
+      label: "Scenario 1",
+      title: "The Perfectionist",
+      situation:
+        "You've been planning to launch your coaching business for 2 years. You've got the certification, the website, the business plan. But you haven't made a single offer.",
+      walkthrough: [
+        { step: "Define", text: "You name the thing, plainly: the coaching practice, live and taking clients." },
+        { step: "Diagnose", text: "I help you find the real block — it's not perfectionism. It's fear of being seen as \"not ready.\"" },
+        { step: "Decode", text: "You see the pattern: every \"one more thing\" that appears right before a launch step." },
+        { step: "Rebuild", text: "Daily breathwork and evidence work rewire the identity — from \"someone getting ready\" to someone who offers." },
+        { step: "Design", text: "Your first move isn't a launch. It's one conversation." },
+        { step: "Do", text: "You take imperfect action — and make your first offer within two weeks." },
+      ],
     },
     {
-      icon: BarChart3,
-      title: "Scenario 2: You get 10 no's",
-      description: "This is still success.",
-      outcome: 'You have data. You know what objections came up. You know what needs to adjust (pricing, offer, messaging). You\'re no longer stuck wondering "what if." You have market feedback.',
-      highlight: false,
-    },
-    {
-      icon: RefreshCw,
-      title: "Scenario 3: You made 5 offers and couldn't make the other 5",
-      description: "There's another block.",
-      outcome: "We identify it and dismantle it.",
-      highlight: false,
+      icon: BookOpen,
+      label: "Scenario 2",
+      title: "The Overwhelmed Achiever",
+      situation:
+        "You're a senior leader with a book inside you. You've started it 4 times. Each time, life got busy and you stopped.",
+      walkthrough: [
+        { step: "Define", text: "You name the thing: the book, finished — a complete first draft." },
+        { step: "Diagnose", text: "I help you find the block — you've been telling yourself you need \"a clear month\" to write. That month is never coming." },
+        { step: "Decode", text: "You see the pattern: writing only counts when it's a big, perfect block of time." },
+        { step: "Rebuild", text: "The identity shifts — from \"someone who writes someday\" to \"someone who writes.\"" },
+        { step: "Design", text: "Your moves fit your real life: 30 minutes a day, not 4-hour blocks." },
+        { step: "Do", text: "Rep after rep, you finish your first draft in eight weeks." },
+      ],
     },
   ]
 
   return (
-    <section className="py-16 sm:py-24 bg-muted/30">
+    <section className="py-20 sm:py-28 bg-muted/40">
       <div className="container mx-auto px-6 sm:px-8 lg:px-12">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-8 text-center">What Happens After</h2>
-          <p className="text-xl text-foreground/80 text-center mb-12">
-            By Week 4, you&apos;ve made 10 offers. Some scenarios:
-          </p>
-          
-          <div className="space-y-6 mb-12">
+          <div className="text-center mb-12">
+            <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-primary mb-4">The Method In Action</p>
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black text-accent text-balance">
+              What This Looks Like In Real Life
+            </h2>
+          </div>
+
+          <div className="space-y-8">
             {scenarios.map((scenario, index) => (
-              <Card 
-                key={index} 
-                className={`p-8 ${scenario.highlight ? 'bg-primary/5 border-2 border-primary/20' : 'bg-white border-2 border-border'}`}
-              >
-                <div className="flex items-start gap-4">
-                  <div className={`w-12 h-12 rounded-xl ${scenario.highlight ? 'bg-primary/20' : 'bg-muted'} flex items-center justify-center shrink-0`}>
-                    <scenario.icon className={`w-6 h-6 ${scenario.highlight ? 'text-primary' : 'text-foreground/60'}`} />
+              <Card key={index} className="p-8 sm:p-10 bg-white border border-border shadow-lg rounded-3xl">
+                <div className="flex items-start gap-4 mb-6">
+                  <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
+                    <scenario.icon className="w-6 h-6 text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold text-accent mb-2">{scenario.title}</h3>
-                    <p className="text-foreground/80 mb-2">{scenario.description}</p>
-                    <p className={`${scenario.highlight ? 'text-foreground/90 font-medium' : 'text-foreground/70'}`}>
-                      {scenario.outcome}
-                    </p>
+                    <span className="text-sm font-bold text-primary uppercase tracking-wide">{scenario.label}</span>
+                    <h3 className="font-serif text-2xl font-bold text-accent">{scenario.title}</h3>
                   </div>
+                </div>
+
+                <p className="text-lg text-foreground/80 leading-relaxed mb-8">{scenario.situation}</p>
+
+                <div className="space-y-4">
+                  {scenario.walkthrough.map((row, i) => (
+                    <div key={i} className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4">
+                      <span className="font-bold text-accent sm:w-24 shrink-0">
+                        {i + 1}. {row.step}
+                      </span>
+                      <p className="text-foreground/75 leading-relaxed">{row.text}</p>
+                    </div>
+                  ))}
                 </div>
               </Card>
             ))}
           </div>
 
-          <Card className="p-8 bg-accent text-white text-center">
-            <p className="text-xl font-bold mb-2">All outcomes are progress.</p>
-            <p className="text-white/80">
-              Because the alternative—staying stuck in planning mode—gets you zero data and zero momentum.
+          <Card className="mt-10 p-8 bg-accent text-white text-center rounded-3xl border-0">
+            <p className="font-serif text-xl sm:text-2xl font-bold mb-2">Every outcome starts the same way: by moving.</p>
+            <p className="text-white/80 leading-relaxed">
+              Because the alternative — staying in planning mode — gets you zero data and zero momentum.
             </p>
           </Card>
         </div>

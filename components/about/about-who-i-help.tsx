@@ -13,12 +13,12 @@ export function AboutWhoIHelp() {
   const dontHelp = [
     "People who genuinely don't know what they want to build (you need exploration, not execution)",
     "People looking for Instagram tactics or marketing funnels (I'm not a marketing coach)",
-    "People who aren't ready to make offers within 4 weeks (this program forces action)",
+    "People who aren't ready to launch within eight weeks (this program forces action)",
   ]
 
   const schedule = [
     { time: "5:30 AM", activity: "Writing content before work" },
-    { time: "8:00 AM", activity: "Corporate day job starts" },
+    { time: "8:00 AM", activity: "The workday starts" },
     { time: "12:30 PM", activity: "Client call on lunch break" },
     { time: "8:00 PM", activity: "Building Ideal Clarity" },
   ]
@@ -29,7 +29,7 @@ export function AboutWhoIHelp() {
         <div className="max-w-5xl mx-auto">
           {/* What I Do Now */}
           <div className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-bold mb-6">What I Do Now</h2>
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black mb-6 text-accent">What I Do Now</h2>
             <p className="text-lg text-foreground/80 leading-relaxed max-w-3xl mx-auto">
               I help corporate professionals who&apos;ve been stuck in planning mode for 6+ months do the same thing.
             </p>
@@ -46,13 +46,14 @@ export function AboutWhoIHelp() {
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
             <div>
               <div className="inline-block bg-primary/10 px-4 py-2 rounded-full border border-primary/20 mb-6">
-                <p className="text-sm font-semibold text-primary">Currently</p>
+                <p className="text-sm font-semibold text-primary">How I Built This</p>
               </div>
               <p className="text-lg text-foreground/80 leading-relaxed mb-4">
-                I&apos;m building Ideal Clarity while working full-time in corporate.
+                I built Ideal Clarity alongside a demanding corporate career — not by leaving my job, and not by
+                throwing my life into chaos.
               </p>
               <p className="text-lg font-semibold text-accent mb-6">
-                I&apos;m not teaching what I did 5 years ago. I&apos;m teaching what I&apos;m doing right now.
+                I&apos;m not teaching theory. I&apos;m teaching what worked, from inside the same constraints you have.
               </p>
               
               <div className="bg-muted/50 rounded-xl p-6 border border-border">
@@ -71,7 +72,7 @@ export function AboutWhoIHelp() {
               </div>
               
               <p className="mt-6 text-lg text-foreground/80 leading-relaxed">
-                This is what building while employed actually looks like. <span className="font-semibold">Fragmented. Exhausting. Strategic.</span>
+                This is what building alongside a career actually looks like. <span className="font-semibold">Fragmented. Exhausting. Strategic.</span>
               </p>
               <p className="text-lg font-bold text-primary mt-2">
                 But it&apos;s working. Because I removed the blocks first.

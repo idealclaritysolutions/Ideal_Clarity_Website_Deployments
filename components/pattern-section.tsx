@@ -11,18 +11,19 @@ export function PatternSection() {
   ]
 
   return (
-    <section className="py-16 sm:py-24 bg-muted/30">
+    <section className="py-20 sm:py-28 bg-muted/40">
       <div className="container mx-auto px-6 sm:px-8 lg:px-12">
         <div className="max-w-4xl mx-auto text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 text-balance">
-            Sound Familiar?
+          <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-primary mb-4">Does This Sound Familiar?</p>
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black mb-6 text-balance text-accent">
+            The Planning Loop
           </h2>
         </div>
 
         <div className="max-w-4xl mx-auto">
           {/* The Loop Visual */}
-          <Card className="p-8 sm:p-12 bg-white border-2 border-border shadow-lg">
-            <h3 className="text-xl sm:text-2xl font-bold text-accent mb-8 text-center">The Loop:</h3>
+          <Card className="p-8 sm:p-12 bg-white border border-border shadow-xl rounded-3xl">
+            <h3 className="font-serif text-xl sm:text-2xl font-bold text-accent mb-8 text-center">The reasons keep changing:</h3>
             
             <div className="space-y-6 mb-10">
               {loopSteps.map((step, index) => (

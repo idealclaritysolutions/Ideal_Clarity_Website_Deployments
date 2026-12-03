@@ -35,7 +35,7 @@ export function AboutStory() {
 
             {/* Story Content */}
             <div className="lg:col-span-3 space-y-6">
-              <h2 className="text-2xl sm:text-3xl font-bold text-accent">My Story</h2>
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-accent">My Story</h2>
               
               <p className="text-lg text-foreground/80 leading-relaxed">
                 I spent over a decade knowing I was called to help people get unstuck.

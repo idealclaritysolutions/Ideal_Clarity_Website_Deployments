@@ -39,10 +39,10 @@ export function BlogNewsletter() {
           <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-6">
             <Mail className="w-8 h-8 text-primary" />
           </div>
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-balance">Get Clarity in Your Inbox</h2>
+          <h2 className="font-serif text-3xl md:text-4xl font-black mb-4 text-balance text-accent">Get New Articles In Your Inbox</h2>
           <p className="text-lg text-muted-foreground mb-8 text-balance">
-            Weekly insights on navigating career transitions, making better decisions, and building momentum. No fluff,
-            just clarity.
+            Practical strategies on breaking through what&apos;s blocking you — delivered when new articles are
+            published. No spam. No fluff. Just clarity.
           </p>
 
           <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">

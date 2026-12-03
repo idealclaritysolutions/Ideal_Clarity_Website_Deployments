@@ -15,22 +15,22 @@ export function AboutApproach() {
       number: "2",
       title: "I Help You Remove It Systematically",
       before: "Not with affirmations or positive thinking.",
-      after: "With The Breakthrough Protocol: daily breathwork + evidence-based belief rewiring.",
+      after: "With The Ideal Clarity Method™: daily breathwork + evidence-based belief rewiring.",
     },
     {
       icon: Rocket,
       number: "3",
       title: "I Make You Execute",
-      before: "Week 4: You make 10 offers to real people.",
+      before: "By week eight: you've launched — your thing exists in the world.",
       after: "I don't let you delay. I don't let you hide.",
     },
   ]
 
   return (
-    <section className="py-16 sm:py-24 bg-muted/30">
+    <section className="py-20 sm:py-28 bg-muted/40">
       <div className="container mx-auto px-6 sm:px-8 lg:px-12">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold text-center mb-12">My Approach</h2>
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black text-center mb-12 text-accent">My Approach</h2>
           
           <div className="space-y-6">
             {approaches.map((approach, index) => (
@@ -42,7 +42,7 @@ export function AboutApproach() {
                     </div>
                   </div>
                   <div className="flex-1">
-                    <h3 className="text-xl font-bold text-accent mb-4">{approach.title}</h3>
+                    <h3 className="font-serif text-xl font-bold text-accent mb-4">{approach.title}</h3>
                     <div className="space-y-2">
                       <p className="text-foreground/70">{approach.before}</p>
                       <p className="text-foreground/90 font-medium">{approach.after}</p>

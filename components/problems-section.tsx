@@ -3,6 +3,7 @@
 import { Clock, Brain, TrendingUp, AlertTriangle } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
+import { CALENDLY_URL, CTA_LABEL } from "@/lib/cta"
 
 export function ProblemsSection() {
   const problems = [
@@ -33,10 +34,11 @@ export function ProblemsSection() {
   ]
 
   return (
-    <section className="py-16 sm:py-24 bg-accent text-white">
+    <section className="py-20 sm:py-28 bg-accent text-white">
       <div className="container mx-auto px-6 sm:px-8 lg:px-12">
         <div className="max-w-4xl mx-auto text-center mb-12 sm:mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 text-balance">
+          <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-primary mb-4">No More Postponing</p>
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black mb-4 text-balance">
             The Real Cost of Staying Stuck
           </h2>
         </div>
@@ -52,7 +54,7 @@ export function ProblemsSection() {
                   <problem.icon className="w-6 h-6 text-primary" />
                 </div>
                 <div>
-                  <h3 className="text-xl sm:text-2xl font-bold mb-3 text-white">{problem.title}</h3>
+                  <h3 className="font-serif text-xl sm:text-2xl font-bold mb-3 text-white">{problem.title}</h3>
                   <p className="text-white/80 leading-relaxed mb-2">{problem.description}</p>
                   <p className="text-white/90 font-medium leading-relaxed">{problem.detail}</p>
                 </div>
@@ -68,10 +70,10 @@ export function ProblemsSection() {
           <Button
             asChild
             size="lg"
-            className="text-lg px-10 py-6 h-auto rounded-full bg-primary hover:bg-primary/90 text-white shadow-xl hover:shadow-2xl transition-all"
+            className="text-lg px-10 py-6 h-auto rounded-full bg-primary hover:bg-primary/90 text-white shadow-xl hover:shadow-2xl transition-all font-bold whitespace-normal text-center leading-snug"
           >
-            <Link href="https://calendly.com/idealclaritysolutions/30min" target="_blank">
-              Book Your Free Strategy Call
+            <Link href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
+              {CTA_LABEL}
             </Link>
           </Button>
         </div>

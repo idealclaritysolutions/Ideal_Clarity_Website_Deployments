@@ -2,8 +2,9 @@
 
 import { useState, useEffect } from "react"
 import { Button } from "@/components/ui/button"
-import { Sparkles } from "lucide-react"
+import { ArrowRight } from "lucide-react"
 import Link from "next/link"
+import { CALENDLY_URL, CTA_LABEL } from "@/lib/cta"
 
 export function FloatingCTA() {
   const [isVisible, setIsVisible] = useState(false)
@@ -39,17 +40,21 @@ export function FloatingCTA() {
   }
 
   return (
-    <div className="fixed bottom-8 right-8 z-50 animate-in fade-in slide-in-from-bottom-4 duration-500">
-      <Button
-        asChild
-        size="lg"
-        className="rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 hover:scale-105 bg-gradient-to-r from-primary to-accent text-white border-0 px-6 py-6 text-base font-semibold"
-      >
-        <Link href="https://calendly.com/idealclaritysolutions/30min" target="_blank">
-          <Sparkles className="h-5 w-5 mr-2" />
-          <span>Book Free Strategy Call</span>
-        </Link>
-      </Button>
+    <div className="fixed bottom-6 right-6 sm:bottom-8 sm:right-8 z-50 animate-in fade-in slide-in-from-bottom-4 duration-500 max-w-[calc(100vw-3rem)]">
+      <div className="rounded-3xl bg-accent text-white shadow-2xl p-5 sm:p-6 border border-white/10">
+        <p className="font-serif font-bold text-base sm:text-lg leading-snug mb-1">Ready to stop postponing it?</p>
+        <p className="text-white/70 text-sm mb-4">Complimentary · 45 minutes</p>
+        <Button
+          asChild
+          size="lg"
+          className="rounded-full shadow-lg hover:shadow-xl transition-all duration-300 bg-primary hover:bg-primary/90 text-white border-0 px-6 py-5 h-auto text-sm sm:text-base font-bold whitespace-normal text-center leading-snug w-full"
+        >
+          <Link href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
+            <span>{CTA_LABEL}</span>
+            <ArrowRight className="h-5 w-5 ml-2 shrink-0" />
+          </Link>
+        </Button>
+      </div>
     </div>
   )
 }

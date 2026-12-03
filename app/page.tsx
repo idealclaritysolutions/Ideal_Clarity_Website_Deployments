@@ -3,6 +3,7 @@ import { Hero } from "@/components/hero"
 import { PatternSection } from "@/components/pattern-section"
 import { ProblemsSection } from "@/components/problems-section"
 import { SolutionSection } from "@/components/solution-section"
+import { MethodSection } from "@/components/method-section"
 import { OfferSection } from "@/components/offer-section"
 import { ForYouSection } from "@/components/for-you-section"
 import { Testimonial } from "@/components/testimonial"
@@ -20,6 +21,7 @@ export default function Home() {
         <PatternSection />
         <ProblemsSection />
         <SolutionSection />
+        <MethodSection />
         <OfferSection />
         <ForYouSection />
         <Testimonial />

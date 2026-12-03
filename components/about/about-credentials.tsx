@@ -4,7 +4,7 @@ export function AboutCredentials() {
   const experience = [
     "15+ years in corporate (nearly a decade at Fortune 1 company)",
     "Built multiple businesses from scratch",
-    "Currently building while employed",
+    "Built Ideal Clarity alongside a corporate career — not by leaving my job",
   ]
 
   const dontHave = [
@@ -14,8 +14,8 @@ export function AboutCredentials() {
   ]
 
   const doHave = [
-    "A proprietary methodology that works (The Breakthrough Protocol)",
-    "Proof I'm doing what I teach (building while employed right now)",
+    "A proprietary methodology that works (The Ideal Clarity Method™)",
+    "Proof I practise what I teach (I built this the same way I coach my clients to build)",
     "The ability to see your blocks when you can't",
   ]
 
@@ -23,7 +23,7 @@ export function AboutCredentials() {
     <section className="py-16 sm:py-24 bg-background">
       <div className="container mx-auto px-6 sm:px-8 lg:px-12">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-bold text-center mb-12">Credentials</h2>
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black text-center mb-12 text-accent">Credentials</h2>
           
           <div className="grid md:grid-cols-3 gap-8">
             {/* Experience */}

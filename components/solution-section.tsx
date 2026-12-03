@@ -24,13 +24,14 @@ export function SolutionSection() {
   ]
 
   return (
-    <section className="py-16 sm:py-24 bg-background">
+    <section className="py-20 sm:py-28 bg-background">
       <div className="container mx-auto px-6 sm:px-8 lg:px-12">
         <div className="max-w-5xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             {/* Left Column - Text */}
             <div>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 text-balance">
+              <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-primary mb-4">The Real Problem</p>
+              <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-black mb-6 text-balance text-accent">
                 You Don&apos;t Have An Information Problem. You Have A Block.
               </h2>
               
@@ -39,7 +40,7 @@ export function SolutionSection() {
                   Here&apos;s what&apos;s actually happening:
                 </p>
                 <p className="text-lg text-foreground/80 leading-relaxed">
-                  You know HOW to start a business. You&apos;ve consumed enough content.
+                  You know HOW to start. You&apos;ve consumed enough content.
                 </p>
                 <p className="text-lg font-semibold text-foreground leading-relaxed">
                   The problem isn&apos;t knowledge. It&apos;s execution.
@@ -68,7 +69,7 @@ export function SolutionSection() {
 
           {/* Blocks Grid */}
           <div className="mt-16">
-            <h3 className="text-xl sm:text-2xl font-bold text-center mb-8 text-accent">
+            <h3 className="font-serif text-xl sm:text-2xl font-bold text-center mb-8 text-accent">
               Common blocks that look like logic:
             </h3>
             
@@ -92,7 +93,7 @@ export function SolutionSection() {
                 Your logical reasons are covering up something deeper.
               </p>
               <p className="text-xl font-bold text-accent leading-relaxed max-w-3xl mx-auto">
-                Once we identify the actual block and remove it, you can execute what you already know how to do.
+                Once I help you identify the actual block and remove it, you can execute what you already know how to do.
               </p>
             </div>
           </div>

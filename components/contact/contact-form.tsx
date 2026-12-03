@@ -9,6 +9,7 @@ import { Textarea } from "@/components/ui/textarea"
 import { Label } from "@/components/ui/label"
 import { Send } from "lucide-react"
 import Link from "next/link"
+import { CALENDLY_URL, CTA_LABEL } from "@/lib/cta"
 
 export function ContactForm() {
   const [formData, setFormData] = useState({
@@ -43,7 +44,7 @@ export function ContactForm() {
 
   return (
     <div className="bg-white border-2 border-border rounded-2xl p-8 shadow-lg">
-      <h2 className="text-2xl font-bold text-accent mb-2">Or Send a Message</h2>
+      <h2 className="font-serif text-2xl font-bold text-accent mb-2">Or Send a Message</h2>
       <p className="text-muted-foreground mb-6">Have a quick question? Send me a message and I&apos;ll get back to you.</p>
 
       <form onSubmit={handleSubmit} className="space-y-5">
@@ -132,8 +133,8 @@ export function ContactForm() {
       <div className="mt-6 pt-6 border-t border-border">
         <p className="text-sm text-muted-foreground text-center">
           Ready to take action?{" "}
-          <Link href="https://calendly.com/idealclaritysolutions/30min" target="_blank" className="text-primary hover:text-primary/80 font-medium">
-            Book your free strategy call
+          <Link href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 font-medium">
+            {CTA_LABEL}
           </Link>
         </p>
       </div>

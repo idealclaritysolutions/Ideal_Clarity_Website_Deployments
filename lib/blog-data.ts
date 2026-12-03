@@ -126,7 +126,7 @@ It's trusting yourself to make it.
 
 Most people know the answer. They just don't trust it yet.
 
-If that's you, [book a clarity session](https://calendly.com/idealclaritysolutions/30min). We'll figure it out together.
+If that's you, [book a clarity session](https://calendly.com/idealclaritysolutions/next-chapter). We'll figure it out together.
     `,
     seo: {
       metaDescription:
@@ -231,7 +231,7 @@ Start asking: "Do I have enough information to take the next step?"
 
 Because clarity isn't a feeling. It's a decision to move forward with what you know.
 
-Ready to get clear? [Book a session](https://calendly.com/idealclaritysolutions/30min).
+Ready to get clear? [Book a session](https://calendly.com/idealclaritysolutions/next-chapter).
     `,
     seo: {
       metaDescription:
@@ -340,7 +340,7 @@ And the only way to break that pattern is to decide, move, and adjust.
 
 Clarity doesn't come from thinking more. It comes from acting on what you already know.
 
-Need help getting unstuck? [Let's talk](https://calendly.com/idealclaritysolutions/30min).
+Need help getting unstuck? [Let's talk](https://calendly.com/idealclaritysolutions/next-chapter).
     `,
     seo: {
       metaDescription:

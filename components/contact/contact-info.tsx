@@ -1,7 +1,8 @@
 import Link from "next/link"
-import { Mail, MessageCircle, Linkedin, Instagram, Clock, MessageSquare, Eye, Users, ArrowRight } from "lucide-react"
+import { Mail, MessageCircle, Linkedin, Instagram, MessageSquare, Eye, Users } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
+import { CALENDLY_URL, CTA_LABEL } from "@/lib/cta"
 
 export function ContactInfo() {
   const callSteps = [
@@ -13,7 +14,9 @@ export function ContactInfo() {
   return (
     <div className="space-y-8">
       <div>
-        <h2 className="text-3xl font-bold text-accent mb-4">What Happens On The Call</h2>
+        <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-primary mb-3">The Next Chapter Conversation</p>
+        <h2 className="font-serif text-3xl font-black text-accent mb-4">What Happens On The Call</h2>
+        <p className="text-foreground/70 leading-relaxed">45 minutes. Focused, honest, and about one thing: the idea you keep postponing.</p>
       </div>
 
       {/* What Happens on Call */}
@@ -49,19 +52,20 @@ export function ContactInfo() {
         </p>
       </Card>
 
-      {/* CTA - Book Free Session */}
-      <div className="bg-gradient-to-br from-primary/10 to-primary/5 p-6 rounded-xl border-2 border-primary/20">
-        <h3 className="text-xl font-bold text-accent mb-3">Book Your Call</h3>
-        <Button asChild size="lg" className="w-full bg-primary hover:bg-primary/90 text-white">
-          <Link href="https://calendly.com/idealclaritysolutions/30min" target="_blank">
-            Book Free 30-Minute Strategy Call
+      {/* CTA - Book Your Conversation */}
+      <div className="bg-gradient-to-br from-primary/10 to-primary/5 p-6 rounded-2xl border-2 border-primary/20">
+        <h3 className="font-serif text-xl font-bold text-accent mb-2">Book Your Call</h3>
+        <p className="text-sm text-foreground/70 mb-4">Complimentary · 45 minutes · No pitch, no pressure</p>
+        <Button asChild size="lg" className="w-full bg-primary hover:bg-primary/90 text-white rounded-full font-bold h-auto py-4 whitespace-normal text-center leading-snug">
+          <Link href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
+            {CTA_LABEL}
           </Link>
         </Button>
       </div>
 
       {/* Other Ways to Reach Me */}
       <div className="space-y-4">
-        <h3 className="text-xl font-bold text-accent mb-4">Other Ways To Reach Me</h3>
+        <h3 className="font-serif text-xl font-bold text-accent mb-4">Other Ways To Reach Me</h3>
 
         <Link
           href="mailto:idealclaritysolutions@gmail.com"
