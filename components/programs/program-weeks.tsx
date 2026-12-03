@@ -20,7 +20,7 @@ const WEEKS = [
     title: "Uncover the Belief",
     step: "Decode",
     description:
-      "I expose the excuse pattern running the loop and the belief underneath it — the one that feels like a fact. Then you build the evidence case against it.",
+      "I expose the excuse pattern running the loop and the belief underneath it — the one that feels like a fact. Underneath it sits an interpretation: you've been reading the uncertainty of a new chapter as evidence about your capability. Then you build the evidence case against it.",
     outcome: "The belief gets named, and the daily evidence work begins.",
   },
   {

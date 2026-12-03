@@ -6,9 +6,10 @@ import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Textarea } from "@/components/ui/textarea"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { ArrowLeft, Plus, Edit, Trash2, Mail, Calendar, Sparkles } from "lucide-react"
+import { ArrowLeft, Plus, Edit, Trash2, Mail, Calendar, Sparkles, LogOut } from "lucide-react"
 import Link from "next/link"
 import { createBlogPost, updateBlogPost, deleteBlogPost, getAllPostsForAdmin, type BlogPost } from "@/app/actions/blog"
+import { verifyAdminPassword, isAdminAuthed, adminLogout } from "@/app/actions/admin-auth"
 import { getAllSubscribers, type Subscriber } from "@/app/actions/newsletter"
 import {
   generateBlogTitle,
@@ -56,6 +57,12 @@ export default function AdminPage() {
   })
 
   useEffect(() => {
+    isAdminAuthed().then((authed) => {
+      if (authed) setIsAuthenticated(true)
+    })
+  }, [])
+
+  useEffect(() => {
     if (isAuthenticated) {
       loadPosts()
       loadSubscribers()
@@ -72,12 +79,21 @@ export default function AdminPage() {
     setSubscribers(allSubscribers)
   }
 
-  const handleLogin = () => {
-    if (password === "idealclarity2025") {
+  const handleLogin = async () => {
+    const ok = await verifyAdminPassword(password)
+    if (ok) {
+      setPassword("")
       setIsAuthenticated(true)
     } else {
       alert("Incorrect password")
     }
+  }
+
+  const handleLogout = async () => {
+    await adminLogout()
+    setIsAuthenticated(false)
+    setPosts([])
+    setSubscribers([])
   }
 
   const generateSlug = (title: string) => {
@@ -354,12 +370,18 @@ export default function AdminPage() {
             </Link>
             <h1 className="text-2xl font-bold">Blog Admin</h1>
           </div>
-          {!showForm && (
-            <Button onClick={handleNewPost}>
-              <Plus className="h-4 w-4 mr-2" />
-              New Post
+          <div className="flex items-center gap-2">
+            <Button variant="ghost" size="sm" onClick={handleLogout}>
+              <LogOut className="h-4 w-4 mr-2" />
+              Logout
             </Button>
-          )}
+            {!showForm && (
+              <Button onClick={handleNewPost}>
+                <Plus className="h-4 w-4 mr-2" />
+                New Post
+              </Button>
+            )}
+          </div>
         </div>
       </div>
 

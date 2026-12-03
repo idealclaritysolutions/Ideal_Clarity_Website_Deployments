@@ -2,6 +2,13 @@
 
 import { sql } from "@/lib/db"
 import { revalidatePath } from "next/cache"
+import { isAdminAuthed } from "@/app/actions/admin-auth"
+
+async function requireAdmin() {
+  if (!(await isAdminAuthed())) {
+    throw new Error("Unauthorized: admin login required")
+  }
+}
 
 export interface BlogPost {
   id: number
@@ -23,6 +30,7 @@ export interface BlogPost {
 
 export async function createBlogPost(data: Omit<BlogPost, "id" | "created_at" | "updated_at">) {
   try {
+    await requireAdmin()
     const result = await sql`
       INSERT INTO blog_posts (
         title, slug, excerpt, content, author, publish_date, category, 
@@ -47,6 +55,7 @@ export async function createBlogPost(data: Omit<BlogPost, "id" | "created_at" | 
 
 export async function updateBlogPost(id: number, data: Partial<BlogPost>) {
   try {
+    await requireAdmin()
     const result = await sql`
       UPDATE blog_posts 
       SET 
@@ -79,6 +88,7 @@ export async function updateBlogPost(id: number, data: Partial<BlogPost>) {
 
 export async function deleteBlogPost(id: number) {
   try {
+    await requireAdmin()
     await sql`DELETE FROM blog_posts WHERE id = ${id}`
 
     revalidatePath("/blog")
@@ -121,6 +131,7 @@ export async function getBlogPostBySlug(slug: string) {
 
 export async function getAllPostsForAdmin() {
   try {
+    await requireAdmin()
     const posts = await sql`
       SELECT * FROM blog_posts 
       ORDER BY created_at DESC

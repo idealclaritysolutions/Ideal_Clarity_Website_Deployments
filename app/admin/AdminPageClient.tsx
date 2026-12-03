@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
@@ -8,6 +8,7 @@ import { Textarea } from "@/components/ui/textarea"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { ArrowLeft, Plus } from "lucide-react"
 import Link from "next/link"
+import { verifyAdminPassword, isAdminAuthed } from "@/app/actions/admin-auth"
 
 export default function AdminPageClient() {
   const [isAuthenticated, setIsAuthenticated] = useState(false)
@@ -27,9 +28,16 @@ export default function AdminPageClient() {
     metaDescription: "",
   })
 
-  // Simple password check (you should change this)
-  const handleLogin = () => {
-    if (password === "idealclarity2025") {
+  useEffect(() => {
+    isAdminAuthed().then((authed) => {
+      if (authed) setIsAuthenticated(true)
+    })
+  }, [])
+
+  const handleLogin = async () => {
+    const ok = await verifyAdminPassword(password)
+    if (ok) {
+      setPassword("")
       setIsAuthenticated(true)
     } else {
       alert("Incorrect password")

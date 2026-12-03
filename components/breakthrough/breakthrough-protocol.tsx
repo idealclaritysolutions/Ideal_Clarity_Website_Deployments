@@ -12,6 +12,7 @@ const STEP_DETAIL: Record<number, string[]> = {
     "In session, I help you see the pattern you can't see from inside, and separate what's actually true from what fear has dressed up as logic. What you think is blocking you: \"I don't know my niche yet.\" What's actually blocking you: \"If I choose the wrong niche, I'll waste years of my life and look stupid.\" Once we find the real block, you name it — out loud.",
   ],
   3: [
+    "This is where we identify the interpretation: you've been reading the uncertainty of a new chapter as evidence about your capability. We separate what is actually true from what the interpretation claims — then we put it to the test.",
     "Once the real block is named, I expose the excuse pattern that's been running the loop — the respectable reasons that keep showing up right on schedule, every time you're about to move.",
     "Then comes the evidence. I give you pieces of evidence that directly contradict your block. Not affirmations. Evidence. For \"If I choose the wrong niche, I'll waste years\": every successful business pivoted at least once; your first niche teaches you what your real niche should be; choosing wrong and adjusting takes months, not years; staying stuck \"figuring it out\" has already cost you a year.",
   ],

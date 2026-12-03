@@ -32,6 +32,10 @@ export function PatternSection() {
           <p className="font-serif text-2xl text-navy font-bold leading-snug mb-5">
             You don&apos;t have an information problem. You have a block.
           </p>
+          <p className="text-lg text-body-muted leading-relaxed mb-5">
+            And underneath the block is an interpretation: you&apos;ve been reading the uncertainty of a new chapter as
+            evidence about your capability. Those are two very different things.
+          </p>
           <p className="text-lg text-body-muted leading-relaxed">
             You can&apos;t think your way past a block. You identify it, remove it, and take action. That&apos;s what I do.
           </p>
