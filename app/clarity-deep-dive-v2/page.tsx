@@ -384,7 +384,7 @@ export default function ClarityDeepDiveV2Page() {
                 <p>But there was one contradiction I couldn&rsquo;t ignore.</p>
                 <p>
                   I could help other people see clearly...<br />
-                  then go home and spend months circling my own next chapter.
+                  then go home and spend months putting my own next chapter off.
                 </p>
                 <p>
                   I knew what I wanted.<br />
@@ -467,7 +467,7 @@ export default function ClarityDeepDiveV2Page() {
             <div className="ic-leave-card" data-reveal>
               <span className="ic-leave-idx">2</span>
               <h3>A new way of seeing your next chapter</h3>
-              <p>We&rsquo;ll replace the story that&rsquo;s been keeping you circling with one that lets you move with confidence instead of hesitation.</p>
+              <p>We&rsquo;ll replace the story that&rsquo;s been keeping you stuck with one that lets you move with confidence instead of hesitation.</p>
             </div>
             <div className="ic-leave-card" data-reveal>
               <span className="ic-leave-idx">3</span>
@@ -515,7 +515,7 @@ export default function ClarityDeepDiveV2Page() {
         <div className="ic-tight ic-center">
           <h2 className="ic-h2-navy" data-reveal>
             The cost isn&rsquo;t the session.<br />
-            <em>It&rsquo;s another year of circling.</em>
+            <em>It&rsquo;s another year of putting it off.</em>
           </h2>
           <div className="ic-prose-navy" data-reveal>
             <p>There&rsquo;s a quiet cost to postponing something that continues asking for your attention.</p>
@@ -659,7 +659,7 @@ export default function ClarityDeepDiveV2Page() {
             <details className="ic-faq-item">
               <summary>How do I know if I&rsquo;m actually stuck?</summary>
               <div className="ic-faq-a">
-                <p>If you&rsquo;ve been circling the same idea for six months&mdash;or six years&mdash;and it still hasn&rsquo;t become real, that&rsquo;s usually worth paying attention to.</p>
+                <p>If you&rsquo;ve been putting the same idea off for six months&mdash;or six years&mdash;and it still hasn&rsquo;t become real, that&rsquo;s usually worth paying attention to.</p>
                 <p>Being stuck doesn&rsquo;t mean you&rsquo;re incapable.</p>
                 <p>It simply means the strategy you&rsquo;ve been using to move forward isn&rsquo;t the one the situation requires anymore.</p>
                 <p>Most of the people I work with are exceptionally capable. That&rsquo;s never been the problem.</p>

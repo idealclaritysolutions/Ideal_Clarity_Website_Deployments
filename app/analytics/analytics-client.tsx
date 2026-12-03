@@ -154,7 +154,7 @@ export function AssessmentAnalytics() {
           <h1 className="text-3xl font-bold">Assessment Analytics</h1>
           <p className="text-muted-foreground">
             {assessmentType === "blocks"
-              ? "From Idea to First Offer — block assessment"
+              ? "Dream Accelerator™ — block assessment"
               : assessmentType === "facts-or-fear"
                 ? "Facts or Fear assessment"
                 : "All assessments combined"}

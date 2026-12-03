@@ -3,17 +3,16 @@
 import { useEffect, useState } from "react";
 
 /**
- * From Idea to First Offer — VSL Landing Page
+ * Dream Accelerator™: From Stuck to Launched — VSL Landing Page
  * Ideal Clarity Solutions
  * Route: app/start-your-business/page.tsx (URL stays /start-your-business)
  * Self-contained: no Tailwind / design-system dependency.
- * Built around The Breakthrough Protocol (3 blocks: Validation / Visibility / Commitment).
+ * Built around The Ideal Clarity Method™ and the three blocks (Validation / Visibility / Commitment).
  * FERAL structure: Feel seen -> Enlighten -> Reveal -> Announce -> Let them see what good looks like.
  */
 
-const CAL_URL = "https://calendly.com/idealclaritysolutions/30min";
+const CAL_URL = "https://calendly.com/idealclaritysolutions/next-chapter";
 const EBOOK_STRIPE = "https://buy.stripe.com/3cIdRae6KdDr8aPaLNdAk0r";
-const PROGRAM_STRIPE = "https://buy.stripe.com/6oU6oI9Qu8j73Uz7zBdAk0q";
 const ASSESSMENT_URL = "https://www.idealclarity.com/resources/10-questions";
 
 function useReveal() {
@@ -173,21 +172,21 @@ export default function StartYourBusinessPage() {
 
             <div className="syb-path syb-path-feature" data-reveal>
               <span className="syb-path-flag">Best results &middot; most complete</span>
-              <span className="syb-path-tag">The Breakthrough</span>
+              <span className="syb-path-tag">Dream Accelerator™</span>
               <span className="syb-path-kicker">Done-with-you &middot; 1-on-1</span>
-              <h3 className="syb-path-title">Remove the block. Make your first offers.</h3>
+              <h3 className="syb-path-title">Remove the block. Launch the thing.</h3>
               <p className="syb-path-desc">
-                Four weeks, one-on-one, to find and remove <em>your</em> specific block and get you
-                making your first ten offers to real people &mdash; while still employed.
+                Eight weeks, one-on-one, to find and remove <em>your</em> specific block and launch
+                the thing you&rsquo;ve been postponing &mdash; a business, a book, a podcast, a
+                nonprofit, or the idea you can&rsquo;t shake &mdash; while still employed.
               </p>
               <ul className="syb-path-list">
                 <li>The clarity of the assessment &mdash; done <em>with</em> you, not by a quiz</li>
                 <li>Every tactic in the playbook &mdash; applied to your situation</li>
-                <li>Your personalized Breakthrough Protocol &amp; weekly accountability</li>
+                <li>Your personalized path through The Ideal Clarity Method™ &amp; weekly accountability</li>
                 <li>Direct access to me the whole way through</li>
               </ul>
-              <a href={PROGRAM_STRIPE} className="syb-btn syb-btn-gold syb-btn-full">Enroll now &mdash; start this week &rarr;</a>
-              <a href={CAL_URL} className="syb-btn syb-btn-ghost syb-btn-full syb-btn-stack">Book a free strategy call first</a>
+              <a href={CAL_URL} className="syb-btn syb-btn-gold syb-btn-full">Book Your FREE Next Chapter Conversation</a>
             </div>
 
           </div>
@@ -336,7 +335,7 @@ export default function StartYourBusinessPage() {
             You can&rsquo;t think your way out of these, because they aren&rsquo;t in your thinking
             &mdash; they&rsquo;re underneath it. But the moment someone names the one that&rsquo;s been
             running your decisions, removes the belief behind it, and hands you the one move that breaks
-            the pattern, everything shifts. That&rsquo;s exactly what The Breakthrough Protocol does.
+            the pattern, everything shifts. That&rsquo;s exactly what The Ideal Clarity Method™ does.
           </p>
         </div>
       </section>
@@ -388,7 +387,7 @@ export default function StartYourBusinessPage() {
             </div>
           </div>
           <p className="syb-body-navy" data-reveal>
-            Starting the business you&rsquo;ve been circling is <em>10% strategy</em> and{" "}
+            Starting the business you&rsquo;ve been postponing is <em>10% strategy</em> and{" "}
             <em>90% getting out of your own way.</em> The blocks above are that 90%. You&rsquo;ve poured
             years into the 10% &mdash; more research, another plan, one more course &mdash; and wondered
             why you&rsquo;re still standing in the same place.
@@ -427,7 +426,7 @@ export default function StartYourBusinessPage() {
               <div>
                 <h3>You&rsquo;ll officially be in business.</h3>
                 <p>Within a week, you make the first real offer &mdash; to an actual person, for actual
-                money. Not more research, not another plan. The thing you&rsquo;ve circled for years
+                money. Not more research, not another plan. The thing you&rsquo;ve been putting off for years
                 finally exists in the world. Whether they say yes or no almost doesn&rsquo;t matter; what
                 matters is you&rsquo;ve crossed the line from &ldquo;thinking about it&rdquo; to <em>in
                 it</em>. That single act rewires how you see yourself.</p>
@@ -512,14 +511,14 @@ export default function StartYourBusinessPage() {
             <p className="syb-body">
               For years I was the person people came to when they needed to think something through
               &mdash; the one who could see someone else&rsquo;s situation clearly in minutes. Then
-              I&rsquo;d go home and circle my own for months. That gap used to confuse me. Now I
+              I&rsquo;d go home and put my own off for months. That gap used to confuse me. Now I
               understand it: no one can see their own block from the inside. That&rsquo;s not a flaw
               &mdash; it&rsquo;s just how being human works.
             </p>
             <p className="syb-body">
               So I made it my work. Not cheerleading, not advice you&rsquo;ve already heard &mdash; but
               the specific skill of seeing the one thing you can&rsquo;t see in yourself, naming it, and
-              handing you a way forward. If you&rsquo;ve been circling the same idea for longer than
+              handing you a way forward. If you&rsquo;ve been putting the same idea off for longer than
               you&rsquo;d like to admit, that&rsquo;s exactly what I&rsquo;m here for.
             </p>
           </div>
@@ -537,7 +536,7 @@ export default function StartYourBusinessPage() {
               { q: "How is this different from talking to a smart friend or mentor?", a: "Your friends and mentors are inside your world. They have history with you, opinions, and a stake in how you see yourself. I come in with none of that. I just see the block that's there and show it to you plainly." },
               { q: "Will you tell me what business to start?", a: "No \u2014 and you don't actually need that. You already have the idea (or three). What you need is to see what's stopping you from committing to one and moving on it. That's the work." },
               { q: "I'm still employed. Can I really do this without quitting?", a: "Yes \u2014 and for most established professionals, building while employed is the smarter path, not the compromise. The $27 playbook lays out exactly how I do it: the schedule, the stealth-mode tactics, the systems. You don't need to burn anything down to start." },
-              { q: "What's the difference between the $27 playbook and the 1-on-1 program?", a: "The playbook is the 'how' \u2014 my exact tactical system, yours to read and apply on your own. The 1-on-1 program is the 'why you specifically aren't moving' \u2014 we find and remove your particular block, then get you making your first ten offers. Many people start with the playbook and the free assessment, then book a call when they're ready to go deeper." },
+              { q: "What's the difference between the $27 playbook and the 1-on-1 program?", a: "The playbook is the 'how' \u2014 my exact tactical system, yours to read and apply on your own. The 1-on-1 program \u2014 Dream Accelerator\u2122: From Stuck to Launched \u2014 is the 'why you specifically aren't moving': over eight weeks we find and remove your particular block, then get your thing launched. Many people start with the playbook and the free assessment, then book a call when they're ready to go deeper." },
             ].map((f, i) => (
               <details className="syb-faq-item" key={i}>
                 <summary>{f.q}</summary>
@@ -565,12 +564,7 @@ export default function StartYourBusinessPage() {
           </p>
           <div className="syb-final-paths" data-reveal>
             <a href={ASSESSMENT_URL} className="syb-btn syb-btn-cream">Take the free assessment</a>
-            <a href={CAL_URL} className="syb-btn syb-btn-gold syb-btn-lg">Book your free strategy call</a>
-          </div>
-          <div className="syb-final-enroll" data-reveal>
-            <a href={PROGRAM_STRIPE} className="syb-btn syb-btn-enroll syb-btn-lg">
-              Or enroll now &mdash; don&rsquo;t let another year decide for you &rarr;
-            </a>
+            <a href={CAL_URL} className="syb-btn syb-btn-gold syb-btn-lg">Book Your FREE Next Chapter Conversation</a>
           </div>
           <p className="syb-microcopy" data-reveal>No pitch. No pressure. Just clarity on what&rsquo;s in your way &mdash; before another year decides for you.</p>
         </div>

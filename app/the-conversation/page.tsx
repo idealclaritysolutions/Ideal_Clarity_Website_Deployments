@@ -494,7 +494,7 @@ export default function TheConversationPage() {
               <summary>Is this therapy?</summary>
               <p>
                 No. This is a focused coaching and advisory conversation
-                about what is happening now, what has kept you circling,
+                about what is happening now, what has kept you putting it off,
                 and what your next honest move could be.
               </p>
             </details>

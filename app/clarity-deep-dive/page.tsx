@@ -195,7 +195,7 @@ export default function ClarityIntensivePage() {
               <span className="cdd-leave-num">3</span>
               <div>
                 <h3>One concrete move.</h3>
-                <p>The single action that turns months of circling into motion. A week from now, you&rsquo;ll feel like a different person than the one who booked this call.</p>
+                <p>The single action that turns months of postponing into motion. A week from now, you&rsquo;ll feel like a different person than the one who booked this call.</p>
               </div>
             </div>
           </div>
@@ -217,7 +217,7 @@ export default function ClarityIntensivePage() {
             </p>
             <p className="cdd-body">
               I was always the person others came to when they needed to think something through, then I&rsquo;d
-              go home and circle my own thing for months. Here&rsquo;s what I learned: nobody can see their
+              go home and put my own thing off for months. Here&rsquo;s what I learned: nobody can see their
               own blind spot from the inside. That&rsquo;s not a flaw &mdash; it&rsquo;s just how being human
               works. So I made it my work to be the person outside the jar, who sees the one thing you can&rsquo;t,
               names it, and hands you a way forward.
@@ -265,7 +265,7 @@ export default function ClarityIntensivePage() {
               { q: "Is this therapy?", a: "No. We're not spending our time in your past. We're looking at what's happening right now, why you're stuck, and what to do about it." },
               { q: "How is this different from talking to a smart friend?", a: "Your friends are inside the situation with you. They have history, opinions, and a stake in protecting you. I come in with none of that. I just see what's there." },
               { q: "Will you tell me what business to start?", a: "No \u2014 and you don't actually need that. You already have the idea. What you need is to see what's stopping you from moving on it. That's what we do \u2014 and you won't just find out what's been in your way. You'll leave with the solution, and the one specific move that finally gets your idea out of your head and into the world \u2014 this week." },
-              { q: "What if I'm not sure I'm \u201Cstuck enough\u201D for this?", a: "If you've been circling the same thing for more than a few months and it still hasn't moved, you're stuck enough. That hesitation you're feeling right now is worth paying attention to." },
+              { q: "What if I'm not sure I'm \u201Cstuck enough\u201D for this?", a: "If you've been putting the same thing off for more than a few months and it still hasn't moved, you're stuck enough. That hesitation you're feeling right now is worth paying attention to." },
               { q: "What's your cancellation policy?", a: "Your session is reserved just for you. You can reschedule for free up to 24 hours before. If you cancel at least 48 hours in advance, you'll get a full refund; within 48 hours the session is non-refundable, but I'll gladly reschedule you once. And if we complete our session and you feel it didn't give you real clarity, tell me by the end of our call and I'll refund you in full." },
             ].map((f, i) => (
               <details className="cdd-faq-item" key={i}>
