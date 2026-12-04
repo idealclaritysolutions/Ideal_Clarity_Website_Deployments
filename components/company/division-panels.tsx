@@ -1,13 +1,15 @@
+import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 
 // The two divisions of Ideal Clarity Solutions LLC, side by side.
+// Each panel opens with a photo band that washes into the panel body.
 // Hover lift, accent glow, and the sliding arrow are CSS only.
 export function DivisionPanels() {
   return (
     <div className="grid lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
       {/* Ideal Clarity — coaching */}
-      <div className="group relative overflow-hidden rounded-[2rem] bg-cream border border-hairline p-10 sm:p-12 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_24px_50px_-24px_rgba(202,108,18,0.45)]">
+      <div className="group relative overflow-hidden rounded-[2rem] bg-cream border border-hairline transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_24px_50px_-24px_rgba(202,108,18,0.45)]">
         <div
           className="absolute -top-24 -right-24 w-[340px] h-[340px] rounded-full pointer-events-none"
           style={{ background: "radial-gradient(circle, rgba(217,178,95,0.30), transparent 65%)" }}
@@ -18,7 +20,20 @@ export function DivisionPanels() {
           style={{ background: "radial-gradient(circle, rgba(242,140,40,0.14), transparent 65%)" }}
           aria-hidden="true"
         />
-        <div className="relative">
+        <div className="relative h-52 sm:h-56">
+          <Image
+            src="/images/workshop.jpg"
+            alt="Chi Chi Jones presenting to a room of business owners"
+            fill
+            className="object-cover"
+            sizes="(min-width: 1024px) 560px, 100vw"
+          />
+          <div
+            className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-b from-transparent to-[#f7f3ea]"
+            aria-hidden="true"
+          />
+        </div>
+        <div className="relative p-10 sm:p-12 pt-8">
           <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-orange-dark mb-4">
             Coaching
           </p>
@@ -40,7 +55,7 @@ export function DivisionPanels() {
       </div>
 
       {/* OpsUnlock — operations automation */}
-      <div className="group relative overflow-hidden rounded-[2rem] bg-navy-deep border border-navy p-10 sm:p-12 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_24px_50px_-22px_rgba(56,189,248,0.50)]">
+      <div className="group relative overflow-hidden rounded-[2rem] bg-navy-deep border border-navy transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_24px_50px_-22px_rgba(56,189,248,0.50)]">
         <div
           className="absolute -top-24 -right-24 w-[340px] h-[340px] rounded-full pointer-events-none"
           style={{ background: "radial-gradient(circle, rgba(56,189,248,0.22), transparent 65%)" }}
@@ -51,7 +66,20 @@ export function DivisionPanels() {
           style={{ background: "radial-gradient(circle, rgba(45,212,191,0.12), transparent 65%)" }}
           aria-hidden="true"
         />
-        <div className="relative">
+        <div className="relative h-52 sm:h-56">
+          <Image
+            src="/images/taking-action.jpg"
+            alt="A business owner checking his phone in a modern office"
+            fill
+            className="object-cover"
+            sizes="(min-width: 1024px) 560px, 100vw"
+          />
+          <div
+            className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-b from-transparent to-[#07182b]"
+            aria-hidden="true"
+          />
+        </div>
+        <div className="relative p-10 sm:p-12 pt-8">
           <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[#38bdf8] mb-4">
             Operations Automation
           </p>
