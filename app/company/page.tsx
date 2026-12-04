@@ -1,5 +1,7 @@
 import type { Metadata } from "next"
 import Image from "next/image"
+import Link from "next/link"
+import { ArrowRight } from "lucide-react"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { DivisionPanels } from "@/components/company/division-panels"
@@ -47,10 +49,71 @@ export default function CompanyPage() {
                 <h1 className="font-serif font-bold text-navy tracking-tight text-5xl sm:text-6xl leading-[1.06] mb-7">
                   One company. Two ways we help.
                 </h1>
-                <p className="text-xl text-body-muted leading-relaxed max-w-xl mx-auto lg:mx-0">
-                  Ideal Clarity Solutions LLC is the home of two divisions: Ideal Clarity, a coaching practice, and
-                  OpsUnlock, operations automation for local businesses.
-                </p>
+                {/* Two divisions, shown not told: a giant gradient "2" beside
+                    two linked pills. The intro sentence survives for screen
+                    readers; all motion is CSS keyframes (see globals.css). */}
+                <div className="flex flex-col items-center gap-7 sm:flex-row sm:justify-center lg:justify-start sm:gap-10">
+                  <p className="sr-only">
+                    Ideal Clarity Solutions LLC is the home of two divisions: Ideal Clarity, a coaching practice,
+                    and OpsUnlock, operations automation for local businesses.
+                  </p>
+                  <div className="division-in flex shrink-0 flex-col items-center" aria-hidden="true">
+                    <span className="division-numeral font-serif font-bold leading-[0.85] text-[7.5rem] sm:text-[8.5rem]">
+                      2
+                    </span>
+                    <span className="mt-3 text-sm font-medium tracking-wide text-body-muted">
+                      divisions, one standard of care
+                    </span>
+                  </div>
+                  <div className="flex w-full max-w-md flex-col gap-4 sm:w-[21rem] sm:max-w-none">
+                    <div className="division-pill-in division-pill-in-1">
+                      <Link
+                        href="/"
+                        aria-label="Ideal Clarity, a coaching practice"
+                        className="division-pill-glow group flex w-full items-center gap-3.5 rounded-full border border-hairline bg-white/90 py-4 pl-6 pr-5 text-left transition-[transform,border-color] duration-300 hover:-translate-y-0.5 hover:border-gold"
+                      >
+                        <span
+                          className="h-2.5 w-2.5 shrink-0 rounded-full bg-primary ring-4 ring-[#f28c28]/15"
+                          aria-hidden="true"
+                        />
+                        <span>
+                          <span className="block font-serif text-xl font-bold leading-tight text-navy">
+                            Ideal Clarity
+                          </span>
+                          <span className="block text-sm leading-snug text-body-muted">a coaching practice</span>
+                        </span>
+                        <ArrowRight
+                          className="ml-auto h-5 w-5 shrink-0 -translate-x-1 text-orange-dark opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100"
+                          aria-hidden="true"
+                        />
+                      </Link>
+                    </div>
+                    <div className="division-pill-in division-pill-in-2">
+                      <a
+                        href="https://opsunlock.com"
+                        aria-label="OpsUnlock, operations automation for local businesses"
+                        className="division-pill-glow division-pill-glow-late group flex w-full items-center gap-3.5 rounded-full border border-hairline bg-white/90 py-4 pl-6 pr-5 text-left transition-[transform,border-color] duration-300 hover:-translate-y-0.5 hover:border-gold"
+                      >
+                        <span
+                          className="h-2.5 w-2.5 shrink-0 rounded-full bg-primary ring-4 ring-[#f28c28]/15"
+                          aria-hidden="true"
+                        />
+                        <span>
+                          <span className="block font-serif text-xl font-bold leading-tight text-navy">
+                            OpsUnlock
+                          </span>
+                          <span className="block text-sm leading-snug text-body-muted">
+                            operations automation for local businesses
+                          </span>
+                        </span>
+                        <ArrowRight
+                          className="ml-auto h-5 w-5 shrink-0 -translate-x-1 text-orange-dark opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100"
+                          aria-hidden="true"
+                        />
+                      </a>
+                    </div>
+                  </div>
+                </div>
                 <div className="h-px w-12 bg-gold mx-auto lg:mx-0 mt-12 mb-6" aria-hidden="true" />
                 <h2 className="font-serif font-bold text-primary tracking-tight text-4xl sm:text-[2.75rem] leading-[1.12]">
                   How may we serve you today?

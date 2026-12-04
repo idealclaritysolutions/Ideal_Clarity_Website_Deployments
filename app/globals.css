@@ -234,6 +234,61 @@
   transition: height 120ms linear;
 }
 
+/* Company hero — two-divisions showcase: a giant gradient numeral and
+   two division pills. CSS keyframes only; entrance states resolve to
+   the fully visible final state, and reduced motion shows it at once. */
+@keyframes division-shimmer {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+@keyframes division-in {
+  from { opacity: 0; transform: scale(0.94); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes division-pill-in {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes division-glow {
+  0%, 100% {
+    box-shadow: 0 10px 28px -14px rgba(16, 40, 68, 0.22),
+      0 0 0 0 rgba(217, 178, 95, 0);
+  }
+  50% {
+    box-shadow: 0 12px 32px -14px rgba(202, 108, 18, 0.35),
+      0 0 22px 2px rgba(217, 178, 95, 0.30);
+  }
+}
+.division-numeral {
+  background-image: linear-gradient(
+    115deg,
+    #cda44e 0%,
+    #d9b25f 28%,
+    #f28c28 52%,
+    #d9b25f 76%,
+    #cda44e 100%
+  );
+  background-size: 220% 220%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: division-shimmer 8s ease-in-out infinite alternate;
+}
+.division-in {
+  animation: division-in 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.division-pill-in {
+  animation: division-pill-in 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.division-pill-in-1 { animation-delay: 150ms; }
+.division-pill-in-2 { animation-delay: 300ms; }
+.division-pill-glow {
+  animation: division-glow 6s ease-in-out infinite;
+}
+.division-pill-glow-late {
+  animation-delay: -3s;
+}
+
 /* Reduced motion: no ambient drift, no loop cycle, no reveal travel */
 @media (prefers-reduced-motion: reduce) {
   .aurora-a, .aurora-b, .aurora-c {
@@ -262,5 +317,11 @@
   }
   .journey-fill {
     transition: none;
+  }
+  .division-numeral,
+  .division-in,
+  .division-pill-in,
+  .division-pill-glow {
+    animation: none;
   }
 }
