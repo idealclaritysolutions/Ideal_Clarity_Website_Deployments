@@ -1,6 +1,7 @@
 import { Card } from "@/components/ui/card"
 import { Check, Calendar, Wind, MessageSquare } from "lucide-react"
 import { METHOD_STEPS } from "@/lib/cta"
+import { MethodJourney } from "@/components/breakthrough/method-journey"
 
 const STEP_DETAIL: Record<number, string[]> = {
   1: [
@@ -51,11 +52,11 @@ export function MethodSteps() {
             <p className="text-lg text-body-muted leading-relaxed">Momentum that compounds — here&apos;s what each step actually looks like.</p>
           </div>
 
-          <div className="space-y-6 sm:space-y-8">
+          <MethodJourney>
             {METHOD_STEPS.map((step) => (
               <Card key={step.n} className="p-8 sm:p-10 bg-white border border-hairline shadow-[0_1px_3px_rgba(16,40,68,0.05)] rounded-3xl">
                 <div className="flex items-start gap-4 sm:gap-5 mb-5">
-                  <span className="font-serif text-4xl text-gold-dark leading-none shrink-0">{step.n}</span>
+                  <span className="step-numeral font-serif text-4xl text-gold-dark leading-none shrink-0">{step.n}</span>
                   <div>
                     <h3 className="font-serif text-2xl font-bold text-navy">{step.name}</h3>
                     <p className="font-semibold text-orange-dark text-lg leading-snug">{step.text}</p>
@@ -83,7 +84,7 @@ export function MethodSteps() {
                 </div>
               </Card>
             ))}
-          </div>
+          </MethodJourney>
 
           {/* The day-to-day rhythm */}
           <Card className="mt-10 p-8 sm:p-10 bg-white border border-hairline shadow-[0_1px_3px_rgba(16,40,68,0.05)] rounded-3xl">

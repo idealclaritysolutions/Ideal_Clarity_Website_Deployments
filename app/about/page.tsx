@@ -8,6 +8,7 @@ import { AboutWhoIHelp } from "@/components/about/about-who-i-help"
 import { AboutApproach } from "@/components/about/about-approach"
 import { AboutCredentials } from "@/components/about/about-credentials"
 import { AboutCTA } from "@/components/about/about-cta"
+import { Reveal } from "@/components/reveal"
 
 export const metadata: Metadata = {
   title: "About - Ideal Clarity Solutions LLC",
@@ -21,12 +22,24 @@ export default function AboutPage() {
       <Header />
       <main>
         <AboutHero />
-        <AboutStory />
-        <AboutBreakthrough />
-        <AboutWhoIHelp />
-        <AboutApproach />
-        <AboutCredentials />
-        <AboutCTA />
+        <Reveal>
+          <AboutStory />
+        </Reveal>
+        <Reveal>
+          <AboutBreakthrough />
+        </Reveal>
+        <Reveal>
+          <AboutWhoIHelp />
+        </Reveal>
+        <Reveal>
+          <AboutApproach />
+        </Reveal>
+        <Reveal>
+          <AboutCredentials />
+        </Reveal>
+        <Reveal>
+          <AboutCTA />
+        </Reveal>
       </main>
       <Footer />
     </div>

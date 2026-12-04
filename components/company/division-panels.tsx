@@ -1,0 +1,76 @@
+import Link from "next/link"
+import { ArrowRight } from "lucide-react"
+
+// The two divisions of Ideal Clarity Solutions LLC, side by side.
+// Hover lift, accent glow, and the sliding arrow are CSS only.
+export function DivisionPanels() {
+  return (
+    <div className="grid lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+      {/* Ideal Clarity — coaching */}
+      <div className="group relative overflow-hidden rounded-[2rem] bg-cream border border-hairline p-10 sm:p-12 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_24px_50px_-24px_rgba(202,108,18,0.45)]">
+        <div
+          className="absolute -top-24 -right-24 w-[340px] h-[340px] rounded-full pointer-events-none"
+          style={{ background: "radial-gradient(circle, rgba(217,178,95,0.30), transparent 65%)" }}
+          aria-hidden="true"
+        />
+        <div
+          className="absolute -bottom-32 -left-24 w-[340px] h-[340px] rounded-full pointer-events-none"
+          style={{ background: "radial-gradient(circle, rgba(242,140,40,0.14), transparent 65%)" }}
+          aria-hidden="true"
+        />
+        <div className="relative">
+          <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-orange-dark mb-4">
+            Coaching
+          </p>
+          <h2 className="font-serif text-4xl sm:text-[2.6rem] font-bold text-navy tracking-tight leading-[1.08] mb-5">
+            Ideal Clarity
+          </h2>
+          <p className="text-lg text-body-muted leading-relaxed mb-10 max-w-md">
+            Mindset &amp; Momentum coaching for high-achieving professionals who are ready to launch a business, a
+            book, a podcast, a nonprofit, or the idea you can&apos;t shake.
+          </p>
+          <Link
+            href="/"
+            className="inline-flex items-center gap-2 rounded-full bg-primary hover:bg-orange-dark text-white font-semibold px-8 py-4 transition-colors"
+          >
+            Visit Ideal Clarity
+            <ArrowRight className="w-5 h-5 transition-transform duration-500 group-hover:translate-x-1.5" />
+          </Link>
+        </div>
+      </div>
+
+      {/* OpsUnlock — operations automation */}
+      <div className="group relative overflow-hidden rounded-[2rem] bg-navy-deep border border-navy p-10 sm:p-12 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_24px_50px_-22px_rgba(56,189,248,0.50)]">
+        <div
+          className="absolute -top-24 -right-24 w-[340px] h-[340px] rounded-full pointer-events-none"
+          style={{ background: "radial-gradient(circle, rgba(56,189,248,0.22), transparent 65%)" }}
+          aria-hidden="true"
+        />
+        <div
+          className="absolute -bottom-32 -left-24 w-[340px] h-[340px] rounded-full pointer-events-none"
+          style={{ background: "radial-gradient(circle, rgba(45,212,191,0.12), transparent 65%)" }}
+          aria-hidden="true"
+        />
+        <div className="relative">
+          <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[#38bdf8] mb-4">
+            Operations Automation
+          </p>
+          <h2 className="font-serif text-4xl sm:text-[2.6rem] font-bold text-white tracking-tight leading-[1.08] mb-5">
+            OpsUnlock
+          </h2>
+          <p className="text-lg text-white/70 leading-relaxed mb-10 max-w-md">
+            Operations help for local businesses: we automate the manual scheduling, follow-up, and paperwork, so
+            small teams get their time back.
+          </p>
+          <a
+            href="https://opsunlock.com"
+            className="inline-flex items-center gap-2 rounded-full bg-[#0284c7] hover:bg-[#0369a1] text-white font-semibold px-8 py-4 transition-colors"
+          >
+            Visit OpsUnlock
+            <ArrowRight className="w-5 h-5 transition-transform duration-500 group-hover:translate-x-1.5" />
+          </a>
+        </div>
+      </div>
+    </div>
+  )
+}

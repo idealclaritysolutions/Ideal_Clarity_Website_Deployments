@@ -73,6 +73,10 @@ export function Footer() {
               Text on WhatsApp
             </Link>
             <span className="hidden sm:inline text-white/30">|</span>
+            <Link href="/company" className="hover:text-primary transition-colors">
+              Our Company
+            </Link>
+            <span className="hidden sm:inline text-white/30">|</span>
             <Link href="/privacy-policy" className="hover:text-primary transition-colors">
               Privacy Policy
             </Link>

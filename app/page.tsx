@@ -9,6 +9,7 @@ import { AboutSection } from "@/components/about-section"
 import { FinalCTA } from "@/components/final-cta"
 import { Footer } from "@/components/footer"
 import { FloatingCTA } from "@/components/floating-cta"
+import { Reveal } from "@/components/reveal"
 
 export default function Home() {
   return (
@@ -16,13 +17,27 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
-        <PatternSection />
-        <MethodSection />
-        <OfferSection />
-        <ForYouSection />
-        <Testimonial />
-        <AboutSection />
-        <FinalCTA />
+        <Reveal>
+          <PatternSection />
+        </Reveal>
+        <Reveal>
+          <MethodSection />
+        </Reveal>
+        <Reveal>
+          <OfferSection />
+        </Reveal>
+        <Reveal>
+          <ForYouSection />
+        </Reveal>
+        <Reveal>
+          <Testimonial />
+        </Reveal>
+        <Reveal>
+          <AboutSection />
+        </Reveal>
+        <Reveal>
+          <FinalCTA />
+        </Reveal>
       </main>
       <Footer />
       <FloatingCTA />

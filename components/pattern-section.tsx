@@ -1,3 +1,5 @@
+import { LoopSteps } from "@/components/loop-steps"
+
 export function PatternSection() {
   const loopSteps = [
     { text: '"I need to figure out my niche first."', timing: "You say:" },
@@ -18,14 +20,7 @@ export function PatternSection() {
           <div className="h-px w-12 bg-gold mx-auto mt-6" aria-hidden="true" />
         </div>
 
-        <div className="grid md:grid-cols-3 gap-10 md:gap-8 max-w-5xl mx-auto mb-16">
-          {loopSteps.map((step) => (
-            <div key={step.timing} className="text-center md:text-left">
-              <p className="text-xs uppercase tracking-wider text-orange-dark font-bold mb-3">{step.timing}</p>
-              <p className="font-serif text-xl text-navy italic leading-relaxed">{step.text}</p>
-            </div>
-          ))}
-        </div>
+        <LoopSteps steps={loopSteps} />
 
         <div className="border-t border-hairline pt-12 max-w-2xl mx-auto text-center">
           <p className="text-lg text-body-muted leading-relaxed mb-5">The reasons keep changing. The pattern doesn&apos;t.</p>

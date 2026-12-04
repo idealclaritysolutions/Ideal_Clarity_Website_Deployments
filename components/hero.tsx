@@ -12,6 +12,22 @@ export function Hero() {
         style={{ background: "radial-gradient(circle, rgba(242,140,40,0.10), transparent 67%)" }}
         aria-hidden="true"
       />
+      {/* Living hero: slow ambient aurora drift in the brand palette (CSS only) */}
+      <div
+        className="aurora-blob aurora-a w-[540px] h-[540px] -top-40 -left-32"
+        style={{ background: "radial-gradient(circle, rgba(217,178,95,0.28), transparent 65%)" }}
+        aria-hidden="true"
+      />
+      <div
+        className="aurora-blob aurora-b w-[620px] h-[620px] -bottom-56 -right-32"
+        style={{ background: "radial-gradient(circle, rgba(242,140,40,0.16), transparent 65%)" }}
+        aria-hidden="true"
+      />
+      <div
+        className="aurora-blob aurora-c w-[460px] h-[460px] top-1/3 left-1/2"
+        style={{ background: "radial-gradient(circle, rgba(205,164,78,0.14), transparent 65%)" }}
+        aria-hidden="true"
+      />
       <div className="container mx-auto px-6 sm:px-8 lg:px-12 relative py-28 sm:py-36">
         <div className="grid lg:grid-cols-[11fr_9fr] gap-14 lg:gap-16 items-center">
           <div className="text-center lg:text-left max-w-2xl mx-auto lg:mx-0">

@@ -9,6 +9,7 @@ import { ProgramGuarantee } from "@/components/programs/program-success"
 import { ProgramForYou } from "@/components/programs/program-for-you"
 import { ProgramFaq } from "@/components/programs/program-faq"
 import { ProgramNextSteps } from "@/components/programs/program-next-steps"
+import { Reveal } from "@/components/reveal"
 
 export const metadata: Metadata = {
   title: "Dream Accelerator™: From Stuck to Launched — Programs | Ideal Clarity Solutions LLC",
@@ -22,12 +23,24 @@ export default function ProgramsPage() {
       <Header />
       <main>
         <ProgramsHero />
-        <ProgramWeeks />
-        <ProgramIncludes />
-        <ProgramGuarantee />
-        <ProgramForYou />
-        <ProgramFaq />
-        <ProgramNextSteps />
+        <Reveal>
+          <ProgramWeeks />
+        </Reveal>
+        <Reveal>
+          <ProgramIncludes />
+        </Reveal>
+        <Reveal>
+          <ProgramGuarantee />
+        </Reveal>
+        <Reveal>
+          <ProgramForYou />
+        </Reveal>
+        <Reveal>
+          <ProgramFaq />
+        </Reveal>
+        <Reveal>
+          <ProgramNextSteps />
+        </Reveal>
       </main>
       <Footer />
       <FloatingCTA />

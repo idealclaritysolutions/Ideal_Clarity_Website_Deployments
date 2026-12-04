@@ -150,3 +150,117 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* Interactive upgrades (Dec 2026): living hero, planning-loop cycle,  */
+/* method scroll journey, gentle reveals. CSS + IntersectionObserver   */
+/* only. Every hidden/pending state is applied by JS after mount, so   */
+/* no-JS visitors always see fully visible content.                    */
+/* ------------------------------------------------------------------ */
+
+/* Living hero — slow drifting aurora blobs in the brand palette */
+@keyframes aurora-drift-a {
+  0%, 100% { transform: translate3d(-4%, -2%, 0) scale(1); }
+  50% { transform: translate3d(5%, 4%, 0) scale(1.12); }
+}
+@keyframes aurora-drift-b {
+  0%, 100% { transform: translate3d(3%, 3%, 0) scale(1.08); }
+  50% { transform: translate3d(-5%, -3%, 0) scale(0.96); }
+}
+@keyframes aurora-drift-c {
+  0%, 100% { transform: translate3d(0%, 4%, 0) scale(1); }
+  50% { transform: translate3d(2%, -4%, 0) scale(1.15); }
+}
+.aurora-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(70px);
+  pointer-events: none;
+  will-change: transform;
+}
+.aurora-a { animation: aurora-drift-a 26s ease-in-out infinite; }
+.aurora-b { animation: aurora-drift-b 34s ease-in-out infinite; }
+.aurora-c { animation: aurora-drift-c 30s ease-in-out infinite; }
+
+/* Gentle reveals — .reveal-pending is added by JS after mount only */
+.reveal-pending {
+  opacity: 0;
+  transform: translateY(16px);
+}
+.reveal-shown {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 600ms ease, transform 600ms ease;
+}
+
+/* Planning Loop cycle — .loop-beat gets .loop-beat-active in sequence */
+.loop-beat {
+  transition: background-color 700ms ease, box-shadow 700ms ease;
+}
+.loop-beat .loop-beat-text {
+  transition: opacity 700ms ease;
+}
+.loop-cycle-on .loop-beat {
+  background-color: transparent;
+}
+.loop-cycle-on .loop-beat .loop-beat-text {
+  opacity: 0.45;
+}
+.loop-cycle-on .loop-beat-active {
+  background-color: var(--cream-tint);
+  box-shadow: inset 0 0 0 1px var(--hairline);
+}
+.loop-cycle-on .loop-beat-active .loop-beat-text {
+  opacity: 1;
+}
+
+/* Method scroll journey — pending states apply only once .journey-armed
+   is added by JS after mount; without JS everything stays fully lit. */
+.journey-armed .method-step {
+  opacity: 0.5;
+  transition: opacity 500ms ease;
+}
+.journey-armed .method-step .step-numeral {
+  color: #b9c6d2;
+  transition: color 500ms ease;
+}
+.journey-armed .method-step.is-active {
+  opacity: 1;
+}
+.journey-armed .method-step.is-active .step-numeral {
+  color: var(--gold-dark);
+}
+.journey-fill {
+  transition: height 120ms linear;
+}
+
+/* Reduced motion: no ambient drift, no loop cycle, no reveal travel */
+@media (prefers-reduced-motion: reduce) {
+  .aurora-a, .aurora-b, .aurora-c {
+    animation: none;
+  }
+  .reveal-pending {
+    opacity: 1;
+    transform: none;
+  }
+  .reveal-shown {
+    transition: none;
+  }
+  .loop-beat, .loop-beat .loop-beat-text {
+    transition: none;
+  }
+  .loop-cycle-on .loop-beat .loop-beat-text {
+    opacity: 1;
+  }
+  .loop-cycle-on .loop-beat-active {
+    background-color: transparent;
+    box-shadow: none;
+  }
+  .journey-armed .method-step,
+  .journey-armed .method-step .step-numeral {
+    transition: none;
+  }
+  .journey-fill {
+    transition: none;
+  }
+}
