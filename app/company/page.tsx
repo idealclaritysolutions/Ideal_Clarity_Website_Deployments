@@ -38,44 +38,45 @@ export default function CompanyPage() {
             style={{ background: "radial-gradient(circle, rgba(205,164,78,0.14), transparent 65%)" }}
             aria-hidden="true"
           />
-          <div className="container mx-auto px-6 sm:px-8 lg:px-12 relative py-24 sm:py-32">
+          <div className="container mx-auto px-6 sm:px-8 lg:px-12 relative py-12 sm:py-16">
             <div className="text-center max-w-2xl mx-auto">
-                <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-orange-dark mb-6">
+                <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-orange-dark mb-5">
                   Ideal Clarity Solutions LLC
                 </p>
-                <h1 className="font-serif font-bold text-navy tracking-tight text-5xl sm:text-6xl leading-[1.06] mb-7">
-                  One company. Two ways we help.
-                </h1>
-                {/* Two divisions, shown not told: a giant gradient "2" with
-                    its caption. The intro sentence survives for screen
-                    readers; all motion is CSS keyframes (see globals.css). */}
-                <div className="flex justify-center">
-                  <p className="sr-only">
-                    Ideal Clarity Solutions LLC is the home of two divisions: Ideal Clarity, a coaching practice,
-                    and OpsUnlock, operations automation for local businesses.
-                  </p>
-                  <div className="division-in flex shrink-0 flex-col items-center" aria-hidden="true">
-                    <span className="division-numeral font-serif font-bold leading-[0.85] text-[7.5rem] sm:text-[8.5rem]">
+                <p className="sr-only">
+                  Ideal Clarity Solutions LLC is the home of two divisions: Ideal Clarity, a coaching practice,
+                  and OpsUnlock, operations automation for local businesses.
+                </p>
+                {/* Fused lockup: the giant gradient "2" leads the headline's
+                    second line, so the numeral and the words are one beat.
+                    The numeral is decorative (aria-hidden); an sr-only "Two"
+                    keeps the heading's accessible name exact. Gradient and
+                    shimmer are CSS only (see globals.css). */}
+                <h1 className="font-serif font-bold text-navy tracking-tight text-5xl sm:text-6xl leading-[1.06]">
+                  <span className="block">One company.</span>
+                  <span className="block mt-1 sm:mt-2">
+                    <span
+                      aria-hidden="true"
+                      className="division-in division-numeral inline-block font-serif font-bold leading-[0.8] text-[5.5rem] sm:text-[7rem] mr-2 sm:mr-3"
+                    >
                       2
                     </span>
-                    <span className="mt-3 text-sm font-medium tracking-wide text-body-muted">
-                      divisions, one standard of care
-                    </span>
-                  </div>
-                </div>
-                <div className="h-px w-12 bg-gold mx-auto mt-12 mb-6" aria-hidden="true" />
+                    <span className="sr-only">Two</span> ways we help.
+                  </span>
+                </h1>
+                <p className="mt-4 text-sm font-medium tracking-wide text-body-muted">
+                  divisions, one standard of care
+                </p>
+                <div className="h-px w-12 bg-gold mx-auto mt-9 mb-5" aria-hidden="true" />
                 <h2 className="font-serif font-bold text-primary tracking-tight text-4xl sm:text-[2.75rem] leading-[1.12]">
                   How may we serve you today?
                 </h2>
-                <p className="font-serif italic text-2xl sm:text-[1.7rem] text-navy/85 leading-snug mt-6">
-                  Coaching for the person. Automation for the business. One standard of care.
-                </p>
             </div>
           </div>
         </section>
 
         <section className="bg-white">
-          <div className="container mx-auto px-6 sm:px-8 lg:px-12 py-14 sm:py-16 pb-20 sm:pb-24">
+          <div className="container mx-auto px-6 sm:px-8 lg:px-12 pt-10 sm:pt-12 pb-20 sm:pb-24">
             <DivisionPanels />
           </div>
         </section>

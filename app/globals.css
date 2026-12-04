@@ -264,6 +264,28 @@
   animation: division-in 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
+/* Company division panels — scroll-triggered "bubble up" entrance.
+   .bubble-pending is added by JS after mount only (see
+   components/company/division-panels.tsx), so no-JS visitors always
+   see the panels at rest. The entrance transform lives on a plain
+   wrapper around each panel, never on the panel itself, so the
+   panel's hover lift keeps working during and after the entrance.
+   .bubble-delay staggers the second panel ~150ms behind the first. */
+.bubble-pending {
+  opacity: 0;
+  transform: translateY(56px) scale(0.96);
+}
+.bubble-shown {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition:
+    opacity 900ms cubic-bezier(0.34, 1.35, 0.64, 1),
+    transform 900ms cubic-bezier(0.34, 1.35, 0.64, 1);
+}
+.bubble-shown.bubble-delay {
+  transition-delay: 150ms;
+}
+
 /* Reduced motion: no ambient drift, no loop cycle, no reveal travel */
 @media (prefers-reduced-motion: reduce) {
   .aurora-a, .aurora-b, .aurora-c {
@@ -296,5 +318,12 @@
   .division-numeral,
   .division-in {
     animation: none;
+  }
+  .bubble-pending {
+    opacity: 1;
+    transform: none;
+  }
+  .bubble-shown {
+    transition: none;
   }
 }

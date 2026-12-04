@@ -1,15 +1,67 @@
+"use client"
+
+import { useEffect, useLayoutEffect, useRef } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 
+// useLayoutEffect on the client (so the pending state lands before paint),
+// plain useEffect during SSR to avoid the React warning. Either way the
+// pending state is only ever applied after mount — with JS disabled or
+// before hydration, the panels render fully visible in their resting
+// layout, exactly like the site's Reveal component.
+const useIsoLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : useEffect
+
 // The two divisions of Ideal Clarity Solutions LLC, side by side.
 // Each panel opens with a photo band that washes into the panel body.
 // Hover lift, accent glow, and the sliding arrow are CSS only.
+//
+// Entrance: each panel sits in a plain wrapper div, and the scroll-
+// triggered "bubble up" (see .bubble-* in globals.css) transforms the
+// WRAPPER, never the panel — so the panel's own hover lift is never in
+// conflict with the entrance, during or after it.
 export function DivisionPanels() {
+  const gridRef = useRef<HTMLDivElement>(null)
+
+  useIsoLayoutEffect(() => {
+    const grid = gridRef.current
+    if (!grid) return
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return
+
+    const wrappers = Array.from(grid.querySelectorAll<HTMLElement>("[data-bubble]"))
+    if (wrappers.length === 0) return
+    wrappers.forEach((w) => w.classList.add("bubble-pending"))
+
+    const show = () => wrappers.forEach((w) => w.classList.add("bubble-shown"))
+
+    if (!("IntersectionObserver" in window)) {
+      show()
+      return
+    }
+
+    // Generous bottom rootMargin: the rise starts while the panels are
+    // still approaching the viewport, so it is already playing as the
+    // visitor finishes the hero's serve line just above.
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            show()
+            observer.disconnect()
+          }
+        }
+      },
+      { threshold: 0, rootMargin: "0px 0px 30% 0px" }
+    )
+    observer.observe(grid)
+    return () => observer.disconnect()
+  }, [])
+
   return (
-    <div className="grid lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+    <div ref={gridRef} className="grid lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
       {/* Ideal Clarity — coaching */}
-      <div className="group relative overflow-hidden rounded-[2rem] bg-cream border border-hairline transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_24px_50px_-24px_rgba(202,108,18,0.45)]">
+      <div data-bubble>
+      <div className="group relative h-full overflow-hidden rounded-[2rem] bg-cream border border-hairline transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_24px_50px_-24px_rgba(202,108,18,0.45)]">
         <div
           className="absolute -top-24 -right-24 w-[340px] h-[340px] rounded-full pointer-events-none"
           style={{ background: "radial-gradient(circle, rgba(217,178,95,0.30), transparent 65%)" }}
@@ -53,9 +105,11 @@ export function DivisionPanels() {
           </Link>
         </div>
       </div>
+      </div>
 
       {/* OpsUnlock — operations automation */}
-      <div className="group relative overflow-hidden rounded-[2rem] bg-navy-deep border border-navy transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_24px_50px_-22px_rgba(56,189,248,0.50)]">
+      <div data-bubble className="bubble-delay">
+      <div className="group relative h-full overflow-hidden rounded-[2rem] bg-navy-deep border border-navy transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_24px_50px_-22px_rgba(56,189,248,0.50)]">
         <div
           className="absolute -top-24 -right-24 w-[340px] h-[340px] rounded-full pointer-events-none"
           style={{ background: "radial-gradient(circle, rgba(56,189,248,0.22), transparent 65%)" }}
@@ -98,6 +152,7 @@ export function DivisionPanels() {
             <ArrowRight className="w-5 h-5 transition-transform duration-500 group-hover:translate-x-1.5" />
           </a>
         </div>
+      </div>
       </div>
     </div>
   )
