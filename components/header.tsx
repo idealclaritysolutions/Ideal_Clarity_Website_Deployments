@@ -5,6 +5,7 @@ import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Menu, X, ArrowRight } from "lucide-react"
 import { useState, useEffect } from "react"
+import { usePathname } from "next/navigation"
 import { createPortal } from "react-dom"
 import { CALENDLY_URL, CTA_LABEL } from "@/lib/cta"
 
@@ -18,6 +19,8 @@ const NAV_LINKS = [
 ]
 
 export function Header() {
+  const pathname = usePathname()
+  const isCompany = pathname === "/company"
   const [open, setOpen] = useState(false)
   const [mounted, setMounted] = useState(false)
 
@@ -67,6 +70,7 @@ export function Header() {
           ))}
         </nav>
 
+        {!isCompany && (
         <div className="p-6 border-t border-border">
           <p className="text-sm text-muted-foreground mb-3">Complimentary · 45 minutes · No pitch, no pressure</p>
           <Button asChild size="lg" className="rounded-full w-full font-bold h-auto py-4 text-base whitespace-normal text-center leading-snug">
@@ -80,6 +84,7 @@ export function Header() {
             </Link>
           </Button>
         </div>
+        )}
       </div>
     </>
   )
@@ -110,12 +115,14 @@ export function Header() {
                   {label}
                 </Link>
               ))}
+              {!isCompany && (
               <Button asChild className="rounded-full bg-primary hover:bg-orange-dark text-white font-semibold shadow-none transition-all h-auto py-3 px-6 text-sm whitespace-normal text-center leading-snug max-w-[290px]">
                 <Link href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">
                   {CTA_LABEL}
                   <ArrowRight className="h-4 w-4 shrink-0" />
                 </Link>
               </Button>
+              )}
             </nav>
 
             <Button
