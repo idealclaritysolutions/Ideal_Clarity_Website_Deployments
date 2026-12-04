@@ -141,8 +141,8 @@ export function DivisionPanels() {
             OpsUnlock
           </h2>
           <p className="text-lg text-white/70 leading-relaxed mb-10 max-w-md">
-            OpsUnlock studies how work flows through a business, finds where it snags, and automates the repetitive
-            handoffs, follow-ups, and admin in between, so small teams get their time back.
+            We study how work flows through a business, find where it snags, and automate the repetitive
+            handoffs, follow-ups, and admin in between, so teams get their time back.
           </p>
           <a
             href="https://opsunlock.com"

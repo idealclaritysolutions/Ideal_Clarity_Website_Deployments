@@ -41,31 +41,21 @@ export default function CompanyPage() {
           <div className="container mx-auto px-6 sm:px-8 lg:px-12 relative py-12 sm:py-16">
             <div className="text-center max-w-2xl mx-auto">
                 <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-orange-dark mb-5">
-                  Ideal Clarity Solutions LLC
+                  Our Company
                 </p>
                 <p className="sr-only">
                   Ideal Clarity Solutions LLC is the home of two divisions: Ideal Clarity, a coaching practice,
                   and OpsUnlock, operations automation for local businesses.
                 </p>
-                {/* Fused lockup: the giant gradient "2" leads the headline's
-                    second line, so the numeral and the words are one beat.
-                    The numeral is decorative (aria-hidden); an sr-only "Two"
-                    keeps the heading's accessible name exact. Gradient and
-                    shimmer are CSS only (see globals.css). */}
-                <h1 className="font-serif font-bold text-navy tracking-tight text-5xl sm:text-6xl leading-[1.06]">
-                  <span className="block">One company.</span>
-                  <span className="block mt-1 sm:mt-2">
-                    <span
-                      aria-hidden="true"
-                      className="division-in division-numeral inline-block font-serif font-bold leading-[0.8] text-[5.5rem] sm:text-[7rem] mr-2 sm:mr-3"
-                    >
-                      2
-                    </span>
-                    <span className="sr-only">Two</span> ways we help.
-                  </span>
+                {/* Headline adopted from the owner's preferred mock:
+                    person in navy, process in a deep bronze, both darker
+                    than the reference so they match the page's text. */}
+                <h1 className="font-serif font-bold tracking-tight text-5xl sm:text-6xl leading-[1.08]">
+                  <span className="block text-navy">Clarity for the person.</span>
+                  <span className="block text-[#8a5f0e] mt-1 sm:mt-2">Clarity for the process.</span>
                 </h1>
-                <p className="mt-4 text-sm font-medium tracking-wide text-body-muted">
-                  divisions, one standard of care
+                <p className="mt-5 text-lg sm:text-xl font-medium text-[#2f3f50]">
+                  Two divisions. One standard of care.
                 </p>
                 <div className="h-px w-12 bg-gold mx-auto mt-9 mb-5" aria-hidden="true" />
                 <h2 className="font-serif font-bold text-primary tracking-tight text-4xl sm:text-[2.75rem] leading-[1.12]">

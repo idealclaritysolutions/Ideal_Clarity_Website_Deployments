@@ -104,6 +104,14 @@ export function Header() {
                 priority
               />
             </Link>
+            {isCompany && (
+              <span className="flex items-center gap-3 sm:gap-4 mr-auto ml-2 sm:ml-4">
+                <span className="h-8 w-px bg-hairline" aria-hidden="true" />
+                <span className="font-serif font-bold text-navy leading-tight text-[15px] sm:text-lg">
+                  Ideal Clarity Solutions <span className="whitespace-nowrap">LLC</span>
+                </span>
+              </span>
+            )}
 
             <nav className="hidden lg:flex items-center gap-7">
               {NAV_LINKS.map(({ href, label }) => (
