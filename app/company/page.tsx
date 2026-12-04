@@ -26,7 +26,7 @@ export default function CompanyPage() {
               <div className="h-px w-12 bg-gold mx-auto mb-7" aria-hidden="true" />
               <p className="text-xl text-body-muted leading-relaxed max-w-2xl mx-auto">
                 Ideal Clarity Solutions LLC is the home of two divisions: Ideal Clarity, a coaching practice, and
-                OpsUnlock, operations automation for local businesses. Choose the one you came for.
+                OpsUnlock, operations automation for local businesses. How may we serve you today?
               </p>
             </div>
           </div>

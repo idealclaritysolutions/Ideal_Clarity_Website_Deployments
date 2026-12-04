@@ -26,8 +26,8 @@ export function DivisionPanels() {
             Ideal Clarity
           </h2>
           <p className="text-lg text-body-muted leading-relaxed mb-10 max-w-md">
-            Mindset &amp; Momentum coaching for high-achieving professionals who are ready to launch a business, a
-            book, a podcast, a nonprofit, or the idea you can&apos;t shake.
+            Coaching for high achievers who are done postponing. We take a business, a book, a podcast, a nonprofit,
+            or the idea you can&apos;t shake from someday to launched.
           </p>
           <Link
             href="/"
@@ -59,8 +59,8 @@ export function DivisionPanels() {
             OpsUnlock
           </h2>
           <p className="text-lg text-white/70 leading-relaxed mb-10 max-w-md">
-            Operations help for local businesses: we automate the manual scheduling, follow-up, and paperwork, so
-            small teams get their time back.
+            OpsUnlock studies how work flows through a business, finds where it snags, and automates the repetitive
+            handoffs, follow-ups, and admin in between, so small teams get their time back.
           </p>
           <a
             href="https://opsunlock.com"
